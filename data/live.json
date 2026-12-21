@@ -1,7 +1,291 @@
 {
- "generated_at": "2026-12-21T11:28:11+00:00",
+ "generated_at": "2026-12-21T13:47:32+00:00",
  "model": "sharp-fair-v1",
  "matches": [
+  {
+   "id": "id1000095575598886",
+   "sport": "football",
+   "league": "Saudi Arabia Saudi Pro League",
+   "home": "Al-Riyadh SC",
+   "away": "Al Hilal SFC",
+   "kickoff": "2026-12-21T14:45:00+00:00",
+   "odds": {
+    "1xbet": {
+     "away": 1.034,
+     "draw": 14.8,
+     "home": 28.0
+    },
+    "betway": {
+     "away": 1.071,
+     "draw": 13.0,
+     "home": 23.0
+    },
+    "betwinner": {
+     "away": 1.034,
+     "draw": 14.8,
+     "home": 28.0
+    },
+    "pinnacle": {
+     "away": 1.066,
+     "draw": 13.69,
+     "home": 24.71
+    }
+   },
+   "odds_at": {
+    "1xbet": "2026-12-21T13:47:19+00:00",
+    "betway": "2026-12-21T13:47:19+00:00",
+    "betwinner": "2026-12-21T13:47:19+00:00",
+    "pinnacle": "2026-12-21T13:47:19+00:00"
+   },
+   "last_snapshot": "2026-12-21T13:47:19+00:00",
+   "prediction": {
+    "outcome": "away",
+    "prob": 0.8921,
+    "base_prob": 0.8921,
+    "confidence": "high",
+    "reasons": [
+     "Prediction: Al Hilal SFC to win, 89% chance.",
+     "Team news: nothing found that changes the picture.",
+     "Bookmakers' fair price says 89%; we broadly agree."
+    ],
+    "made_at": "2026-12-21T13:47:19+00:00"
+   },
+   "value_bets": []
+  },
+  {
+   "id": "id1000005272723394",
+   "sport": "football",
+   "league": "Turkiye Super Lig",
+   "home": "Trabzonspor",
+   "away": "Kocaelispor",
+   "kickoff": "2026-12-21T17:00:00+00:00",
+   "odds": {
+    "1xbet": {
+     "away": 5.94,
+     "draw": 4.325,
+     "home": 1.584
+    },
+    "betway": {
+     "away": 5.75,
+     "draw": 4.333,
+     "home": 1.5
+    },
+    "betwinner": {
+     "away": 5.8,
+     "draw": 4.22,
+     "home": 1.55
+    },
+    "pinnacle": {
+     "away": 6.23,
+     "draw": 4.49,
+     "home": 1.534
+    }
+   },
+   "odds_at": {
+    "1xbet": "2026-12-21T13:47:19+00:00",
+    "betway": "2026-12-21T13:47:19+00:00",
+    "betwinner": "2026-12-21T13:47:19+00:00",
+    "pinnacle": "2026-12-21T13:47:19+00:00"
+   },
+   "last_snapshot": "2026-12-21T13:47:19+00:00",
+   "prediction": {
+    "outcome": "home",
+    "prob": 0.6298,
+    "base_prob": 0.6298,
+    "confidence": "high",
+    "reasons": [
+     "Prediction: Trabzonspor to win, 63% chance.",
+     "Team news: nothing found that changes the picture.",
+     "Bookmakers' fair price says 63%; we broadly agree."
+    ],
+    "made_at": "2026-12-21T13:47:19+00:00"
+   },
+   "value_bets": [],
+   "insights": [
+    [
+     "Why the price",
+     "Trabzonspor have a better league record, a stronger home record, plus home advantage \u2014 that is why they are favourites."
+    ],
+    [
+     "Table",
+     "Trabzonspor 2nd (34 pts from 15), Kocaelispor 7th (27 pts from 15)."
+    ],
+    [
+     "Recent form",
+     "last 5: Trabzonspor WWWWL (12 pts), Kocaelispor WDWDW (11 pts)."
+    ],
+    [
+     "Home / away",
+     "Trabzonspor at home W7 D0 L0; Kocaelispor away W4 D1 L3."
+    ],
+    [
+     "Goals per game",
+     "Trabzonspor 2.1 scored, 0.7 conceded; Kocaelispor 1.3 scored, 0.9 conceded."
+    ],
+    [
+     "Chances (xG)",
+     "Trabzonspor create 1.8 and allow 1.5 a game; Kocaelispor create 1.4 and allow 1.1."
+    ],
+    [
+     "Head to head",
+     "last 2: Trabzonspor 2 wins, 0 draws, Kocaelispor 0 wins (latest Kocaelispor 1-2 Trabzonspor, Jan 2026)."
+    ]
+   ],
+   "stats": {
+    "code": "T1",
+    "home_pos": 2,
+    "away_pos": 7,
+    "home_form": "WWWWL",
+    "away_form": "WDWDW",
+    "h2h": [
+     2,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "id1000095575598888",
+   "sport": "football",
+   "league": "Saudi Arabia Saudi Pro League",
+   "home": "Al-Ittihad Club",
+   "away": "Al-Shabab FC (SA)",
+   "kickoff": "2026-12-21T17:00:00+00:00",
+   "odds": {
+    "1xbet": {
+     "away": 3.18,
+     "draw": 3.85,
+     "home": 2.019
+    },
+    "betway": {
+     "away": 3.0,
+     "draw": 4.0,
+     "home": 2.0
+    },
+    "betwinner": {
+     "away": 3.18,
+     "draw": 3.85,
+     "home": 2.019
+    },
+    "pinnacle": {
+     "away": 3.16,
+     "draw": 4.02,
+     "home": 2.07
+    }
+   },
+   "odds_at": {
+    "1xbet": "2026-12-21T13:47:19+00:00",
+    "betway": "2026-12-21T13:47:19+00:00",
+    "betwinner": "2026-12-21T13:47:19+00:00",
+    "pinnacle": "2026-12-21T13:47:19+00:00"
+   },
+   "last_snapshot": "2026-12-21T13:47:19+00:00",
+   "prediction": {
+    "outcome": "home",
+    "prob": 0.4608,
+    "base_prob": 0.4608,
+    "confidence": "medium",
+    "reasons": [
+     "Prediction: Al-Ittihad Club to win, 46% chance.",
+     "Team news: nothing found that changes the picture.",
+     "Bookmakers' fair price says 46%; we broadly agree."
+    ],
+    "made_at": "2026-12-21T13:47:19+00:00"
+   },
+   "value_bets": []
+  },
+  {
+   "id": "id1000023872531084",
+   "sport": "football",
+   "league": "Portugal Liga Portugal",
+   "home": "Rio Ave FC",
+   "away": "SL Benfica",
+   "kickoff": "2026-12-21T18:45:00+00:00",
+   "odds": {
+    "1xbet": {
+     "away": 1.068,
+     "draw": 15.0,
+     "home": 33.0
+    },
+    "betway": {
+     "away": 1.091,
+     "draw": 11.0,
+     "home": 21.0
+    },
+    "betwinner": {
+     "away": 1.048,
+     "draw": 14.5,
+     "home": 32.0
+    },
+    "pinnacle": {
+     "away": 1.097,
+     "draw": 11.0,
+     "home": 23.71
+    }
+   },
+   "odds_at": {
+    "1xbet": "2026-12-21T13:47:19+00:00",
+    "betway": "2026-12-21T13:47:19+00:00",
+    "betwinner": "2026-12-21T13:47:19+00:00",
+    "pinnacle": "2026-12-21T13:47:19+00:00"
+   },
+   "last_snapshot": "2026-12-21T13:47:19+00:00",
+   "prediction": {
+    "outcome": "away",
+    "prob": 0.8726,
+    "base_prob": 0.8726,
+    "confidence": "high",
+    "reasons": [
+     "Prediction: SL Benfica to win, 87% chance.",
+     "Team news: nothing found that changes the picture.",
+     "Bookmakers' fair price says 87%; we broadly agree."
+    ],
+    "made_at": "2026-12-21T13:47:19+00:00"
+   },
+   "value_bets": [],
+   "insights": [
+    [
+     "Why the price",
+     "SL Benfica have a better league record, a strong away record, better recent form, better underlying numbers (xG), which offsets Rio Ave FC's home advantage."
+    ],
+    [
+     "Table",
+     "Rio Ave FC 15th (12 pts from 14), SL Benfica 2nd (37 pts from 14)."
+    ],
+    [
+     "Recent form",
+     "last 5: Rio Ave FC LLDDW (5 pts), SL Benfica WWWWW (15 pts)."
+    ],
+    [
+     "Home / away",
+     "Rio Ave FC at home W1 D2 L4; SL Benfica away W6 D0 L1."
+    ],
+    [
+     "Goals per game",
+     "Rio Ave FC 0.9 scored, 1.9 conceded; SL Benfica 2.9 scored, 0.9 conceded."
+    ],
+    [
+     "Chances (xG)",
+     "Rio Ave FC create 0.7 and allow 1.7 a game; SL Benfica create 2.4 and allow 0.7."
+    ],
+    [
+     "Head to head",
+     "last 2: Rio Ave FC 0 wins, 1 draw, SL Benfica 1 win (latest Rio Ave FC 0-2 SL Benfica, Jan 2026)."
+    ]
+   ],
+   "stats": {
+    "code": "P1",
+    "home_pos": 15,
+    "away_pos": 2,
+    "home_form": "LLDDW",
+    "away_form": "WWWWW",
+    "h2h": [
+     0,
+     1,
+     1
+    ]
+   }
+  },
   {
    "id": "id1000000872478788",
    "sport": "football",
@@ -31,31 +315,30 @@
      "home": 1.88
     },
     "pinnacle": {
-     "away": 3.92,
-     "draw": 3.93,
-     "home": 1.909
+     "away": 3.91,
+     "draw": 3.95,
+     "home": 1.934
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-21T08:05:10+00:00",
-    "betway": "2026-12-21T08:05:10+00:00",
-    "betwinner": "2026-12-21T08:05:10+00:00",
+    "1xbet": "2026-12-21T13:47:19+00:00",
+    "betway": "2026-12-21T13:47:19+00:00",
+    "betwinner": "2026-12-21T13:47:19+00:00",
     "livescorebet": "2026-12-21T08:05:10+00:00",
-    "pinnacle": "2026-12-21T08:05:10+00:00"
+    "pinnacle": "2026-12-21T13:47:19+00:00"
    },
-   "last_snapshot": "2026-12-21T08:05:10+00:00",
+   "last_snapshot": "2026-12-21T13:47:19+00:00",
    "prediction": {
     "outcome": "home",
-    "prob": 0.5069,
-    "base_prob": 0.5069,
+    "prob": 0.504,
+    "base_prob": 0.504,
     "confidence": "medium",
     "reasons": [
-     "Prediction: Athletic Bilbao to win, 51% chance.",
-     "Home advantage: Athletic Bilbao play at home.",
+     "Prediction: Athletic Bilbao to win, 50% chance.",
      "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 51%; we broadly agree."
+     "Bookmakers' fair price says 50%; we broadly agree."
     ],
-    "made_at": "2026-12-21T08:05:10+00:00"
+    "made_at": "2026-12-21T13:47:19+00:00"
    },
    "value_bets": [],
    "insights": [
@@ -110,19 +393,19 @@
    "kickoff": "2026-12-21T20:00:00+00:00",
    "odds": {
     "1xbet": {
-     "away": 3.395,
-     "draw": 3.96,
-     "home": 2.135
+     "away": 3.66,
+     "draw": 3.88,
+     "home": 2.064
     },
     "betway": {
-     "away": 3.25,
-     "draw": 3.8,
+     "away": 3.3,
+     "draw": 3.75,
      "home": 2.05
     },
     "betwinner": {
-     "away": 3.26,
-     "draw": 3.82,
-     "home": 2.06
+     "away": 3.52,
+     "draw": 3.74,
+     "home": 1.99
     },
     "livescorebet": {
      "away": 3.3,
@@ -130,31 +413,30 @@
      "home": 2.04
     },
     "pinnacle": {
-     "away": 3.37,
-     "draw": 3.85,
-     "home": 2.11
+     "away": 3.5,
+     "draw": 3.82,
+     "home": 2.09
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-21T08:05:10+00:00",
-    "betway": "2026-12-21T08:05:10+00:00",
-    "betwinner": "2026-12-21T08:05:10+00:00",
+    "1xbet": "2026-12-21T13:47:19+00:00",
+    "betway": "2026-12-21T13:47:19+00:00",
+    "betwinner": "2026-12-21T13:47:19+00:00",
     "livescorebet": "2026-12-21T08:05:10+00:00",
-    "pinnacle": "2026-12-21T08:05:10+00:00"
+    "pinnacle": "2026-12-21T13:47:19+00:00"
    },
-   "last_snapshot": "2026-12-21T08:05:10+00:00",
+   "last_snapshot": "2026-12-21T13:47:19+00:00",
    "prediction": {
     "outcome": "home",
-    "prob": 0.4599,
-    "base_prob": 0.4599,
+    "prob": 0.4664,
+    "base_prob": 0.4664,
     "confidence": "medium",
     "reasons": [
-     "Prediction: Chelsea FC to win, 46% chance.",
-     "Home advantage: Chelsea FC play at home.",
+     "Prediction: Chelsea FC to win, 47% chance.",
      "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 46%; we broadly agree."
+     "Bookmakers' fair price says 47%; we broadly agree."
     ],
-    "made_at": "2026-12-21T08:05:10+00:00"
+    "made_at": "2026-12-21T13:47:19+00:00"
    },
    "value_bets": [],
    "insights": [
@@ -199,6 +481,236 @@
      1
     ]
    }
+  },
+  {
+   "id": "id1000023872531080",
+   "sport": "football",
+   "league": "Portugal Liga Portugal",
+   "home": "FC Famalicao",
+   "away": "FC Porto",
+   "kickoff": "2026-12-21T20:45:00+00:00",
+   "odds": {
+    "1xbet": {
+     "away": 1.374,
+     "draw": 5.1,
+     "home": 9.3
+    },
+    "betway": {
+     "away": 1.333,
+     "draw": 5.0,
+     "home": 8.5
+    },
+    "betwinner": {
+     "away": 1.344,
+     "draw": 4.98,
+     "home": 9.1
+    },
+    "pinnacle": {
+     "away": 1.354,
+     "draw": 5.2,
+     "home": 9.58
+    }
+   },
+   "odds_at": {
+    "1xbet": "2026-12-21T13:47:19+00:00",
+    "betway": "2026-12-21T13:47:19+00:00",
+    "betwinner": "2026-12-21T13:47:19+00:00",
+    "pinnacle": "2026-12-21T13:47:19+00:00"
+   },
+   "last_snapshot": "2026-12-21T13:47:19+00:00",
+   "prediction": {
+    "outcome": "away",
+    "prob": 0.7134,
+    "base_prob": 0.7134,
+    "confidence": "high",
+    "reasons": [
+     "Prediction: FC Porto to win, 71% chance.",
+     "Team news: nothing found that changes the picture.",
+     "Bookmakers' fair price says 71%; we broadly agree."
+    ],
+    "made_at": "2026-12-21T13:47:19+00:00"
+   },
+   "value_bets": [],
+   "insights": [
+    [
+     "Why the price",
+     "FC Porto have a better league record, a strong away record, better recent form, better underlying numbers (xG), which offsets FC Famalicao's home advantage."
+    ],
+    [
+     "Table",
+     "FC Famalicao 10th (17 pts from 14), FC Porto 1st (40 pts from 14)."
+    ],
+    [
+     "Recent form",
+     "last 5: FC Famalicao LWLWD (7 pts), FC Porto WWWDW (13 pts)."
+    ],
+    [
+     "Home / away",
+     "FC Famalicao at home W2 D2 L2; FC Porto away W6 D1 L0."
+    ],
+    [
+     "Goals per game",
+     "FC Famalicao 1.4 scored, 1.5 conceded; FC Porto 2.4 scored, 0.6 conceded."
+    ],
+    [
+     "Chances (xG)",
+     "FC Famalicao create 1.0 and allow 1.4 a game; FC Porto create 2.1 and allow 0.8."
+    ],
+    [
+     "Head to head",
+     "last 2: FC Famalicao 0 wins, 1 draw, FC Porto 1 win (latest FC Porto 2-2 FC Famalicao, Apr 2026)."
+    ]
+   ],
+   "stats": {
+    "code": "P1",
+    "home_pos": 10,
+    "away_pos": 1,
+    "home_form": "LWLWD",
+    "away_form": "WWWDW",
+    "h2h": [
+     0,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "id1000023872531078",
+   "sport": "football",
+   "league": "Portugal Liga Portugal",
+   "home": "SC Braga",
+   "away": "Academico de Viseu FC",
+   "kickoff": "2026-12-22T18:45:00+00:00",
+   "odds": {
+    "1xbet": {
+     "away": 7.85,
+     "draw": 4.735,
+     "home": 1.443
+    },
+    "betway": {
+     "away": 7.5,
+     "draw": 4.75,
+     "home": 1.375
+    },
+    "betwinner": {
+     "away": 7.6,
+     "draw": 4.64,
+     "home": 1.416
+    },
+    "pinnacle": {
+     "away": 7.7,
+     "draw": 4.7,
+     "home": 1.404
+    }
+   },
+   "odds_at": {
+    "1xbet": "2026-12-21T13:47:19+00:00",
+    "betway": "2026-12-21T13:47:19+00:00",
+    "betwinner": "2026-12-21T13:47:19+00:00",
+    "pinnacle": "2026-12-21T13:47:19+00:00"
+   },
+   "last_snapshot": "2026-12-21T13:47:19+00:00",
+   "prediction": {
+    "outcome": "home",
+    "prob": 0.6752,
+    "base_prob": 0.6752,
+    "confidence": "high",
+    "reasons": [
+     "Prediction: SC Braga to win, 68% chance.",
+     "Team news: nothing found that changes the picture.",
+     "Bookmakers' fair price says 68%; we broadly agree."
+    ],
+    "made_at": "2026-12-21T13:47:19+00:00"
+   },
+   "value_bets": [],
+   "insights": [
+    [
+     "Why the price",
+     "SC Braga have a stronger home record, better recent form, better underlying numbers (xG), plus home advantage \u2014 that is why they are favourites."
+    ],
+    [
+     "Table",
+     "SC Braga 6th (21 pts from 14), Academico de Viseu FC 8th (21 pts from 14)."
+    ],
+    [
+     "Recent form",
+     "last 5: SC Braga WWDWL (10 pts), Academico de Viseu FC WLLLD (4 pts)."
+    ],
+    [
+     "Home / away",
+     "SC Braga at home W4 D0 L2; Academico de Viseu FC away W3 D2 L2."
+    ],
+    [
+     "Goals per game",
+     "SC Braga 1.4 scored, 1.2 conceded; Academico de Viseu FC 1.3 scored, 1.4 conceded."
+    ],
+    [
+     "Chances (xG)",
+     "SC Braga create 1.4 and allow 1.0 a game; Academico de Viseu FC create 1.3 and allow 1.7."
+    ]
+   ],
+   "stats": {
+    "code": "P1",
+    "home_pos": 6,
+    "away_pos": 8,
+    "home_form": "WWDWL",
+    "away_form": "WLLLD",
+    "h2h": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "id1000023872531088",
+   "sport": "football",
+   "league": "Portugal Liga Portugal",
+   "home": "Sporting CP",
+   "away": "Estoril Praia",
+   "kickoff": "2026-12-22T20:45:00+00:00",
+   "odds": {
+    "1xbet": {
+     "away": 14.6,
+     "draw": 8.55,
+     "home": 1.181
+    },
+    "betway": {
+     "away": 11.0,
+     "draw": 8.0,
+     "home": 1.182
+    },
+    "betwinner": {
+     "away": 14.0,
+     "draw": 8.3,
+     "home": 1.155
+    },
+    "pinnacle": {
+     "away": 12.66,
+     "draw": 8.0,
+     "home": 1.18
+    }
+   },
+   "odds_at": {
+    "1xbet": "2026-12-21T13:47:19+00:00",
+    "betway": "2026-12-21T13:47:19+00:00",
+    "betwinner": "2026-12-21T13:47:19+00:00",
+    "pinnacle": "2026-12-21T13:47:19+00:00"
+   },
+   "last_snapshot": "2026-12-21T13:47:19+00:00",
+   "prediction": {
+    "outcome": "home",
+    "prob": 0.806,
+    "base_prob": 0.806,
+    "confidence": "high",
+    "reasons": [
+     "Prediction: Sporting CP to win, 81% chance.",
+     "Team news: nothing found that changes the picture.",
+     "Bookmakers' fair price says 81%; we broadly agree."
+    ],
+    "made_at": "2026-12-21T13:47:19+00:00"
+   },
+   "value_bets": []
   }
  ],
  "results": []
