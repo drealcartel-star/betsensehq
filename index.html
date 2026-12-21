@@ -366,7 +366,9 @@ function teamNews(m){
 }
 M.forEach(teamNews);
 function reasons(m){
-  if(m.live)return (m.liveReasons||[]).map(t=>{const k=t.split(/[:·]/)[0].trim();return[k.length<18?esc(k):'Note',esc(t.slice(k.length).replace(/^\s*[:·]\s*/,''))||esc(t),null]});
+  if(m.live){const row=t=>{const k=t.split(/[:·]/)[0].trim();return[k.length<18?esc(k):'Note',esc(t.slice(k.length).replace(/^\s*[:·]\s*/,''))||esc(t),null]};
+    const R=(m.liveReasons||[]).map(row),ins=(m.insights||[]).map(([k,v])=>[esc(k),esc(v),null]);
+    return R.length&&/^Prediction/.test(R[0][0])?[R[0],...ins,...R.slice(1)]:[...ins,...R]}
   const mk=m.mk[0],P=m.pred,i=P.oi,n=mk.outs.length,R=[];
   const fav=i==0?m.home:i==n-1?m.away:null,pts=f=>f.split(' ').reduce((a,c)=>a+(c=='W'?3:c=='D'?1:0),0);
   R.push(['Strength',`${m.proj}.${fav?` Our ratings make ${esc(fav)} the stronger side.`:' The ratings are close, so a draw is the most likely single result.'}`,null]);
@@ -391,11 +393,12 @@ function liveMatch(x){
   if(!sharp||sharp.some(v=>!v)){const ks=Object.values(odds);sharp=order.map((o,i)=>ks.reduce((a,b)=>a+b[i],0)/ks.length)}
   const inv=sharp.map(v=>1/v),S=inv.reduce((a,b)=>a+b,0),fp=inv.map(v=>v/S);
   const P=x.prediction||{},oi=Math.max(0,order.indexOf(P.outcome||'home')),k=new Date(x.kickoff);
-  const day=k.toDateString()==new Date().toDateString()?'Today':k.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'});
+  const TZ='Africa/Lagos',ymd=t=>t.toLocaleDateString('en-CA',{timeZone:TZ}),hm=k.toLocaleTimeString('en-GB',{timeZone:TZ,hour:'2-digit',minute:'2-digit'});
+  const tom=new Date(Date.now()+864e5),day=ymd(k)==ymd(new Date())?'Today':ymd(k)==ymd(tom)?'Tomorrow':k.toLocaleDateString('en-GB',{timeZone:TZ,weekday:'short',day:'numeric',month:'short'});
   const tip=oi==1?'Draw':(oi==0?x.home:x.away)+' to win';
-  return {id:'L'+x.id,live:true,sport:'fb',lg:x.league,home:x.home,away:x.away,time:k.toTimeString().slice(0,5),
-    when:`${day} ${k.toTimeString().slice(0,5)} · live odds`,proj:`Odds updated ${new Date(x.last_snapshot).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}`,
-    pred:{tip,p:P.prob||fp[oi],mi:0,oi,score:null,extra:'',ep:0},liveReasons:P.reasons||[],
+  return {id:'L'+x.id,live:true,sport:'fb',lg:x.league,home:x.home,away:x.away,time:hm,
+    when:`${day} ${hm} Nigeria time · live odds`,proj:`Odds updated ${new Date(x.last_snapshot).toLocaleString('en-GB',{timeZone:'Africa/Lagos',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}`,
+    pred:{tip,p:P.prob||fp[oi],mi:0,oi,score:null,extra:'',ep:0},liveReasons:(P.reasons||[]).filter(t=>!/^Home advantage/.test(t)),insights:x.insights||[],
     mk:[{n:'Match result',outs:[{l:'Home win',s:x.home,p:fp[0]},{l:'Draw',p:fp[1]},{l:'Away win',s:x.away,p:fp[2]}],odds,sharp}],
     news:[],base:fp,form:{home:'',away:''}};
 }
@@ -407,7 +410,7 @@ async function loadLive(){
     for(let i=M.length-1;i>=0;i--)if(M[i].sport=='fb')M.splice(i,1);
     M.unshift(...ms);for(const k in BYID)delete BYID[k];for(const m of M)BYID[m.id]=m;
     LIVE=d;$('livebar').hidden=false;
-    $('livebar').innerHTML=`<b>Live</b> Football: real odds from ${[...new Set(ms.flatMap(m=>Object.keys(m.mk[0].odds)))].length} bookmakers, updated ${new Date(d.generated_at).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}. Other sports are still sample data.`;
+    $('livebar').innerHTML=`<b>Live</b> Football: real odds from ${[...new Set(ms.flatMap(m=>Object.keys(m.mk[0].odds)))].length} bookmakers, updated ${new Date(d.generated_at).toLocaleString('en-GB',{timeZone:'Africa/Lagos',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}. Other sports are still sample data.`;
     S.slip=S.slip.filter(k=>BYID[k.split('|')[0]]);render();
   }catch(e){}
 }
@@ -558,7 +561,7 @@ function accsFor(legs){return BOOKS.map(([k,n])=>{let t=1,miss=0;for(const l of 
 function snapshotSlip(){
   const legs=slipLegs(),st=+S.stake||0,now=new Date();
   return{id:'s'+now.getTime(),t:now.getTime(),
-    name:now.toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}),
+    name:now.toLocaleString('en-GB',{timeZone:'Africa/Lagos',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}),
     stake:st,keys:[...S.slip],chance:legs.reduce((a,l)=>a*l.o.p,1),
     legs:legs.map(l=>({pick:l.o.l+(l.o.s?' ('+l.o.s+')':''),match:l.m.home+' vs '+l.m.away,lg:l.m.lg,time:l.m.time,book:BN[l.bk],odds:l.mk.odds[l.bk][l.oi]})),
     accs:accsFor(legs).map(a=>({n:a.n,t:+a.t.toFixed(2),miss:a.miss}))};
