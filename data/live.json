@@ -1,0 +1,121 @@
+{
+ "generated_at": "2026-12-21T11:01:12+00:00",
+ "model": "sharp-fair-v1",
+ "matches": [
+  {
+   "id": "id1000000872478788",
+   "sport": "football",
+   "league": "Spain LaLiga",
+   "home": "Athletic Bilbao",
+   "away": "Real Betis Seville",
+   "kickoff": "2026-12-21T20:00:00+00:00",
+   "odds": {
+    "1xbet": {
+     "away": 3.88,
+     "draw": 3.945,
+     "home": 1.983
+    },
+    "betway": {
+     "away": 3.75,
+     "draw": 3.8,
+     "home": 1.875
+    },
+    "betwinner": {
+     "away": 3.74,
+     "draw": 3.8,
+     "home": 1.91
+    },
+    "livescorebet": {
+     "away": 3.6,
+     "draw": 3.65,
+     "home": 1.88
+    },
+    "pinnacle": {
+     "away": 3.92,
+     "draw": 3.93,
+     "home": 1.909
+    }
+   },
+   "odds_at": {
+    "1xbet": "2026-12-21T08:05:10+00:00",
+    "betway": "2026-12-21T08:05:10+00:00",
+    "betwinner": "2026-12-21T08:05:10+00:00",
+    "livescorebet": "2026-12-21T08:05:10+00:00",
+    "pinnacle": "2026-12-21T08:05:10+00:00"
+   },
+   "last_snapshot": "2026-12-21T08:05:10+00:00",
+   "prediction": {
+    "outcome": "home",
+    "prob": 0.5069,
+    "base_prob": 0.5069,
+    "confidence": "medium",
+    "reasons": [
+     "Prediction: Athletic Bilbao to win, 51% chance.",
+     "Home advantage: Athletic Bilbao play at home.",
+     "Team news: nothing found that changes the picture.",
+     "Bookmakers' fair price says 51%; we broadly agree."
+    ],
+    "made_at": "2026-12-21T08:05:10+00:00"
+   },
+   "value_bets": []
+  },
+  {
+   "id": "id1000001772221504",
+   "sport": "football",
+   "league": "England Premier League",
+   "home": "Chelsea FC",
+   "away": "Aston Villa",
+   "kickoff": "2026-12-21T20:00:00+00:00",
+   "odds": {
+    "1xbet": {
+     "away": 3.395,
+     "draw": 3.96,
+     "home": 2.135
+    },
+    "betway": {
+     "away": 3.25,
+     "draw": 3.8,
+     "home": 2.05
+    },
+    "betwinner": {
+     "away": 3.26,
+     "draw": 3.82,
+     "home": 2.06
+    },
+    "livescorebet": {
+     "away": 3.3,
+     "draw": 3.65,
+     "home": 2.04
+    },
+    "pinnacle": {
+     "away": 3.37,
+     "draw": 3.85,
+     "home": 2.11
+    }
+   },
+   "odds_at": {
+    "1xbet": "2026-12-21T08:05:10+00:00",
+    "betway": "2026-12-21T08:05:10+00:00",
+    "betwinner": "2026-12-21T08:05:10+00:00",
+    "livescorebet": "2026-12-21T08:05:10+00:00",
+    "pinnacle": "2026-12-21T08:05:10+00:00"
+   },
+   "last_snapshot": "2026-12-21T08:05:10+00:00",
+   "prediction": {
+    "outcome": "home",
+    "prob": 0.4599,
+    "base_prob": 0.4599,
+    "confidence": "medium",
+    "reasons": [
+     "Prediction: Chelsea FC to win, 46% chance.",
+     "Home advantage: Chelsea FC play at home.",
+     "Team news: nothing found that changes the picture.",
+     "Bookmakers' fair price says 46%; we broadly agree."
+    ],
+    "made_at": "2026-12-21T08:05:10+00:00"
+   },
+   "value_bets": []
+  }
+ ],
+ "results": []
+}
