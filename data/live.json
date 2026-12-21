@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T11:03:11+00:00",
+ "generated_at": "2026-12-21T11:27:19+00:00",
  "model": "sharp-fair-v1",
  "matches": [
   {
@@ -57,7 +57,49 @@
     ],
     "made_at": "2026-12-21T08:05:10+00:00"
    },
-   "value_bets": []
+   "value_bets": [],
+   "insights": [
+    [
+     "Why the price",
+     "Mixed picture: Athletic Bilbao have better underlying numbers (xG); Real Betis Seville have a better league record. With home advantage counted, bookmakers make Athletic Bilbao slight favourites."
+    ],
+    [
+     "Table",
+     "Athletic Bilbao 7th (24 pts from 16), Real Betis Seville 4th (31 pts from 16)."
+    ],
+    [
+     "Recent form",
+     "last 5: Athletic Bilbao DLWDD (6 pts), Real Betis Seville WDLWD (8 pts)."
+    ],
+    [
+     "Home / away",
+     "Athletic Bilbao at home W3 D3 L2; Real Betis Seville away W4 D3 L1."
+    ],
+    [
+     "Goals per game",
+     "Athletic Bilbao 1.6 scored, 1.1 conceded; Real Betis Seville 1.8 scored, 1.4 conceded."
+    ],
+    [
+     "Chances (xG)",
+     "Athletic Bilbao create 1.7 and allow 1.1 a game; Real Betis Seville create 1.6 and allow 1.8."
+    ],
+    [
+     "Head to head",
+     "last 2: Athletic Bilbao 2 wins, 0 draws, Real Betis Seville 0 wins (latest Athletic Bilbao 2-1 Real Betis Seville, Mar 2026)."
+    ]
+   ],
+   "stats": {
+    "code": "SP1",
+    "home_pos": 7,
+    "away_pos": 4,
+    "home_form": "DLWDD",
+    "away_form": "WDLWD",
+    "h2h": [
+     2,
+     0,
+     0
+    ]
+   }
   },
   {
    "id": "id1000001772221504",
@@ -114,7 +156,49 @@
     ],
     "made_at": "2026-12-21T08:05:10+00:00"
    },
-   "value_bets": []
+   "value_bets": [],
+   "insights": [
+    [
+     "Why the price",
+     "The teams are closely matched, so home advantage is the main thing tilting it towards Chelsea FC."
+    ],
+    [
+     "Table",
+     "Chelsea FC 8th (23 pts from 15), Aston Villa 9th (22 pts from 15)."
+    ],
+    [
+     "Recent form",
+     "last 5: Chelsea FC LLWWD (7 pts), Aston Villa DDWDW (9 pts)."
+    ],
+    [
+     "Home / away",
+     "Chelsea FC at home W5 D1 L2; Aston Villa away W3 D3 L1."
+    ],
+    [
+     "Goals per game",
+     "Chelsea FC 2.0 scored, 1.8 conceded; Aston Villa 1.8 scored, 1.5 conceded."
+    ],
+    [
+     "Chances (xG)",
+     "Chelsea FC create 1.4 and allow 1.6 a game; Aston Villa create 1.6 and allow 1.6."
+    ],
+    [
+     "Head to head",
+     "last 2: Chelsea FC 1 win, 0 draws, Aston Villa 1 win (latest Aston Villa 1-4 Chelsea FC, Mar 2026)."
+    ]
+   ],
+   "stats": {
+    "code": "E0",
+    "home_pos": 8,
+    "away_pos": 9,
+    "home_form": "LLWWD",
+    "away_form": "DDWDW",
+    "h2h": [
+     1,
+     0,
+     1
+    ]
+   }
   }
  ],
  "results": []
