@@ -385,9 +385,11 @@ const BYID=Object.fromEntries(M.map(m=>[m.id,m]));
 // ---------- live data (published by the tracker to data/live.json on the website) ----------
 const BOOKMAP={sportybet:'sporty',bet9ja:'b9',livescorebet:'ls',msport:'ms',betking:'bk','1xbet':'x1',betway:'bw',betwinner:'bwn',melbet:'mb','22bet':'b22'};
 let LIVE=null;
+const SPMAP={football:'fb',basketball:'bb',tennis:'tn','ice hockey':'ih','american football':'af',volleyball:'vb'};
 function liveMatch(x){
-  const order=['home','draw','away'],sh=x.odds.pinnacle,odds={};
-  for(const [slug,p] of Object.entries(x.odds)){const k=BOOKMAP[slug];if(k&&p.home&&p.away)odds[k]=order.map(o=>p[o])}
+  const sp=SPMAP[x.sport];if(!sp)return null;
+  const three=sp=='fb',order=three?['home','draw','away']:['home','away'],sh=x.odds.pinnacle,odds={};
+  for(const [slug,p] of Object.entries(x.odds)){const k=BOOKMAP[slug];if(k&&order.every(o=>p[o]))odds[k]=order.map(o=>p[o])}
   if(!Object.keys(odds).length)return null;
   let sharp=sh&&order.map(o=>sh[o]);
   if(!sharp||sharp.some(v=>!v)){const ks=Object.values(odds);sharp=order.map((o,i)=>ks.reduce((a,b)=>a+b[i],0)/ks.length)}
@@ -395,22 +397,28 @@ function liveMatch(x){
   const P=x.prediction||{},oi=Math.max(0,order.indexOf(P.outcome||'home')),k=new Date(x.kickoff);
   const TZ='Africa/Lagos',ymd=t=>t.toLocaleDateString('en-CA',{timeZone:TZ}),hm=k.toLocaleTimeString('en-GB',{timeZone:TZ,hour:'2-digit',minute:'2-digit'});
   const tom=new Date(Date.now()+864e5),day=ymd(k)==ymd(new Date())?'Today':ymd(k)==ymd(tom)?'Tomorrow':k.toLocaleDateString('en-GB',{timeZone:TZ,weekday:'short',day:'numeric',month:'short'});
-  const tip=oi==1?'Draw':(oi==0?x.home:x.away)+' to win';
-  return {id:'L'+x.id,live:true,sport:'fb',lg:x.league,home:x.home,away:x.away,time:hm,
+  const pick=order[oi],tip=pick=='draw'?'Draw':(pick=='home'?x.home:x.away)+' to win';
+  const outs=three?[{l:'Home win',s:x.home,p:fp[0]},{l:'Draw',p:fp[1]},{l:'Away win',s:x.away,p:fp[2]}]
+    :sp=='tn'?[{l:x.home+' to win',p:fp[0]},{l:x.away+' to win',p:fp[1]}]:[{l:'Home win',s:x.home,p:fp[0]},{l:'Away win',s:x.away,p:fp[1]}];
+  const mkName=three?'Match result':sp=='tn'||sp=='vb'?'Match winner':'Winner (incl. overtime)';
+  return {id:'L'+x.id,live:true,sport:sp,lg:x.league,home:x.home,away:x.away,time:hm,
     when:`${day} ${hm} Nigeria time · live odds`,proj:`Odds updated ${new Date(x.last_snapshot).toLocaleString('en-GB',{timeZone:'Africa/Lagos',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}`,
     pred:{tip,p:P.prob||fp[oi],mi:0,oi,score:null,extra:'',ep:0},liveReasons:(P.reasons||[]).filter(t=>!/^Home advantage/.test(t)),insights:x.insights||[],
-    mk:[{n:'Match result',outs:[{l:'Home win',s:x.home,p:fp[0]},{l:'Draw',p:fp[1]},{l:'Away win',s:x.away,p:fp[2]}],odds,sharp}],
+    mk:[{n:mkName,outs,odds,sharp}],
     news:[],base:fp,form:{home:'',away:''}};
 }
 async function loadLive(){
   try{
     const r=await fetch('data/live.json',{cache:'no-store'});if(!r.ok)return;
-    const d=await r.json(),ms=(d.matches||[]).filter(x=>x.sport=='football').map(liveMatch).filter(Boolean);
+    const d=await r.json(),ms=(d.matches||[]).map(liveMatch).filter(Boolean);
     if(!ms.length)return;
-    for(let i=M.length-1;i>=0;i--)if(M[i].sport=='fb')M.splice(i,1);
+    const liveSp=new Set(ms.map(m=>m.sport));
+    for(let i=M.length-1;i>=0;i--)if(liveSp.has(M[i].sport)&&!M[i].live)M.splice(i,1);
     M.unshift(...ms);for(const k in BYID)delete BYID[k];for(const m of M)BYID[m.id]=m;
     LIVE=d;$('livebar').hidden=false;
-    $('livebar').innerHTML=`<b>Live</b> Football: real odds from ${[...new Set(ms.flatMap(m=>Object.keys(m.mk[0].odds)))].length} bookmakers, updated ${new Date(d.generated_at).toLocaleString('en-GB',{timeZone:'Africa/Lagos',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}. Other sports are still sample data.`;
+    const SPN={fb:'Football',bb:'Basketball',tn:'Tennis',ih:'Ice hockey',af:'American football',vb:'Volleyball'},
+      live=[...liveSp].map(k=>SPN[k]),rest=Object.keys(SPN).filter(k=>!liveSp.has(k)).map(k=>SPN[k]);
+    $('livebar').innerHTML=`<b>Live</b> ${live.join(', ')}: real odds from ${[...new Set(ms.flatMap(m=>Object.keys(m.mk[0].odds)))].length} bookmakers, updated ${new Date(d.generated_at).toLocaleString('en-GB',{timeZone:'Africa/Lagos',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}.${rest.length?` ${rest.join(', ')}: sample data.`:''}`;
     S.slip=S.slip.filter(k=>BYID[k.split('|')[0]]);render();
   }catch(e){}
 }
