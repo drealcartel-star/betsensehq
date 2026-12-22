@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T13:13:42+00:00",
+ "generated_at": "2026-12-22T13:16:27+00:00",
  "model": "sharp-fair-v1",
  "sports": {
   "basketball": {
@@ -109,60 +109,6 @@
     }
    },
    "upcoming_or_waiting": 9
-  },
-  "ice hockey": {
-   "last_7_days": {
-    "team_news": {
-     "predictions_changed_by_news": 0
-    },
-    "predictions": {
-     "n": 0,
-     "hit": null,
-     "by_confidence": {}
-    },
-    "value_bets": {
-     "n": 0,
-     "win": null,
-     "roi": null,
-     "clv_vs_same_book": null,
-     "clv_vs_sharp_close": null
-    }
-   },
-   "last_30_days": {
-    "team_news": {
-     "predictions_changed_by_news": 0
-    },
-    "predictions": {
-     "n": 0,
-     "hit": null,
-     "by_confidence": {}
-    },
-    "value_bets": {
-     "n": 0,
-     "win": null,
-     "roi": null,
-     "clv_vs_same_book": null,
-     "clv_vs_sharp_close": null
-    }
-   },
-   "all_time": {
-    "team_news": {
-     "predictions_changed_by_news": 0
-    },
-    "predictions": {
-     "n": 0,
-     "hit": null,
-     "by_confidence": {}
-    },
-    "value_bets": {
-     "n": 0,
-     "win": null,
-     "roi": null,
-     "clv_vs_same_book": null,
-     "clv_vs_sharp_close": null
-    }
-   },
-   "upcoming_or_waiting": 11
   }
  }
 }
