@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T13:16:27+00:00",
+ "generated_at": "2026-12-22T15:20:14+00:00",
  "model": "sharp-fair-v1",
  "matches": [
   {
@@ -759,5 +759,56 @@
    "value_bets": []
   }
  ],
- "results": []
+ "results": [
+  {
+   "home": "FC Famalicao",
+   "away": "FC Porto",
+   "league": "Portugal Liga Portugal",
+   "kickoff": "2026-12-21T20:45:00+00:00",
+   "score": "3-4",
+   "pick": "away",
+   "prob": 0.7134,
+   "result": "won"
+  },
+  {
+   "home": "Athletic Bilbao",
+   "away": "Real Betis Seville",
+   "league": "Spain LaLiga",
+   "kickoff": "2026-12-21T20:00:00+00:00",
+   "score": "2-1",
+   "pick": "home",
+   "prob": 0.504,
+   "result": "won"
+  },
+  {
+   "home": "Chelsea FC",
+   "away": "Aston Villa",
+   "league": "England Premier League",
+   "kickoff": "2026-12-21T20:00:00+00:00",
+   "score": "0-2",
+   "pick": "home",
+   "prob": 0.4664,
+   "result": "lost"
+  },
+  {
+   "home": "Rio Ave FC",
+   "away": "SL Benfica",
+   "league": "Portugal Liga Portugal",
+   "kickoff": "2026-12-21T18:45:00+00:00",
+   "score": "2-5",
+   "pick": "away",
+   "prob": 0.8726,
+   "result": "won"
+  },
+  {
+   "home": "Trabzonspor",
+   "away": "Kocaelispor",
+   "league": "Turkiye Super Lig",
+   "kickoff": "2026-12-21T17:00:00+00:00",
+   "score": "0-1",
+   "pick": "home",
+   "prob": 0.6298,
+   "result": "lost"
+  }
+ ]
 }
