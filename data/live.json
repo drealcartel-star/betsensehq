@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T13:13:41+00:00",
+ "generated_at": "2026-12-22T13:16:27+00:00",
  "model": "sharp-fair-v1",
  "matches": [
   {
@@ -20,10 +20,10 @@
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-22T13:13:09+00:00",
-    "pinnacle": "2026-12-22T13:13:09+00:00"
+    "1xbet": "2026-12-22T13:16:10+00:00",
+    "pinnacle": "2026-12-22T13:16:10+00:00"
    },
-   "last_snapshot": "2026-12-22T13:13:09+00:00",
+   "last_snapshot": "2026-12-22T13:16:10+00:00",
    "prediction": {
     "outcome": "away",
     "prob": 0.6817,
@@ -34,7 +34,7 @@
      "Team news: nothing found that changes the picture.",
      "Bookmakers' fair price says 68%; we broadly agree."
     ],
-    "made_at": "2026-12-22T13:13:09+00:00"
+    "made_at": "2026-12-22T13:16:10+00:00"
    },
    "value_bets": []
   },
@@ -68,12 +68,12 @@
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-22T13:13:09+00:00",
-    "betway": "2026-12-22T13:13:09+00:00",
-    "betwinner": "2026-12-22T13:13:09+00:00",
-    "pinnacle": "2026-12-22T13:13:09+00:00"
+    "1xbet": "2026-12-22T13:16:10+00:00",
+    "betway": "2026-12-22T13:16:10+00:00",
+    "betwinner": "2026-12-22T13:16:10+00:00",
+    "pinnacle": "2026-12-22T13:16:10+00:00"
    },
-   "last_snapshot": "2026-12-22T13:13:09+00:00",
+   "last_snapshot": "2026-12-22T13:16:10+00:00",
    "prediction": {
     "outcome": "home",
     "prob": 0.6672,
@@ -84,7 +84,7 @@
      "Team news: nothing found that changes the picture.",
      "Bookmakers' fair price says 67%; we broadly agree."
     ],
-    "made_at": "2026-12-22T13:13:09+00:00"
+    "made_at": "2026-12-22T13:16:10+00:00"
    },
    "value_bets": [],
    "insights": [
@@ -144,10 +144,10 @@
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-22T13:13:09+00:00",
-    "pinnacle": "2026-12-22T13:13:09+00:00"
+    "1xbet": "2026-12-22T13:16:10+00:00",
+    "pinnacle": "2026-12-22T13:16:10+00:00"
    },
-   "last_snapshot": "2026-12-22T13:13:09+00:00",
+   "last_snapshot": "2026-12-22T13:16:10+00:00",
    "prediction": {
     "outcome": "home",
     "prob": 0.6824,
@@ -158,7 +158,7 @@
      "Team news: nothing found that changes the picture.",
      "Bookmakers' fair price says 68%; we broadly agree."
     ],
-    "made_at": "2026-12-22T13:13:09+00:00"
+    "made_at": "2026-12-22T13:16:10+00:00"
    },
    "value_bets": []
   },
@@ -180,10 +180,10 @@
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-22T13:13:09+00:00",
-    "pinnacle": "2026-12-22T13:13:09+00:00"
+    "1xbet": "2026-12-22T13:16:10+00:00",
+    "pinnacle": "2026-12-22T13:16:10+00:00"
    },
-   "last_snapshot": "2026-12-22T13:13:09+00:00",
+   "last_snapshot": "2026-12-22T13:16:10+00:00",
    "prediction": {
     "outcome": "away",
     "prob": 0.596,
@@ -194,7 +194,7 @@
      "Team news: nothing found that changes the picture.",
      "Bookmakers' fair price says 60%; we broadly agree."
     ],
-    "made_at": "2026-12-22T13:13:09+00:00"
+    "made_at": "2026-12-22T13:16:10+00:00"
    },
    "value_bets": []
   },
@@ -216,10 +216,10 @@
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-22T13:13:09+00:00",
-    "pinnacle": "2026-12-22T13:13:09+00:00"
+    "1xbet": "2026-12-22T13:16:10+00:00",
+    "pinnacle": "2026-12-22T13:16:10+00:00"
    },
-   "last_snapshot": "2026-12-22T13:13:09+00:00",
+   "last_snapshot": "2026-12-22T13:16:10+00:00",
    "prediction": {
     "outcome": "away",
     "prob": 0.6831,
@@ -230,7 +230,7 @@
      "Team news: nothing found that changes the picture.",
      "Bookmakers' fair price says 68%; we broadly agree."
     ],
-    "made_at": "2026-12-22T13:13:09+00:00"
+    "made_at": "2026-12-22T13:16:10+00:00"
    },
    "value_bets": []
   },
@@ -252,10 +252,10 @@
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-22T13:13:09+00:00",
-    "pinnacle": "2026-12-22T13:13:09+00:00"
+    "1xbet": "2026-12-22T13:16:10+00:00",
+    "pinnacle": "2026-12-22T13:16:10+00:00"
    },
-   "last_snapshot": "2026-12-22T13:13:09+00:00",
+   "last_snapshot": "2026-12-22T13:16:10+00:00",
    "prediction": {
     "outcome": "away",
     "prob": 0.6509,
@@ -266,7 +266,7 @@
      "Team news: nothing found that changes the picture.",
      "Bookmakers' fair price says 65%; we broadly agree."
     ],
-    "made_at": "2026-12-22T13:13:09+00:00"
+    "made_at": "2026-12-22T13:16:10+00:00"
    },
    "value_bets": []
   },
@@ -300,12 +300,12 @@
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-22T13:13:09+00:00",
-    "betway": "2026-12-22T13:13:09+00:00",
-    "betwinner": "2026-12-22T13:13:09+00:00",
-    "pinnacle": "2026-12-22T13:13:09+00:00"
+    "1xbet": "2026-12-22T13:16:10+00:00",
+    "betway": "2026-12-22T13:16:10+00:00",
+    "betwinner": "2026-12-22T13:16:10+00:00",
+    "pinnacle": "2026-12-22T13:16:10+00:00"
    },
-   "last_snapshot": "2026-12-22T13:13:09+00:00",
+   "last_snapshot": "2026-12-22T13:16:10+00:00",
    "prediction": {
     "outcome": "home",
     "prob": 0.809,
@@ -316,168 +316,9 @@
      "Team news: nothing found that changes the picture.",
      "Bookmakers' fair price says 81%; we broadly agree."
     ],
-    "made_at": "2026-12-22T13:13:09+00:00"
+    "made_at": "2026-12-22T13:16:10+00:00"
    },
    "value_bets": []
-  },
-  {
-   "id": "toa_1a16a5553f43a8db58b0709871d52d6b",
-   "sport": "ice hockey",
-   "league": "USA NHL",
-   "home": "New York Rangers",
-   "away": "New Jersey Devils",
-   "kickoff": "2026-12-23T00:07:00+00:00",
-   "odds": {
-    "1xbet": {
-     "away": 2.07,
-     "home": 3.12
-    },
-    "pinnacle": {
-     "away": 1.62,
-     "home": 2.44
-    }
-   },
-   "odds_at": {
-    "1xbet": "2026-12-22T13:13:09+00:00",
-    "pinnacle": "2026-12-22T13:13:09+00:00"
-   },
-   "last_snapshot": "2026-12-22T13:13:09+00:00",
-   "prediction": {
-    "outcome": "away",
-    "prob": 0.601,
-    "base_prob": 0.601,
-    "confidence": "high",
-    "reasons": [
-     "Prediction: New Jersey Devils to win, 60% chance.",
-     "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 60%; we broadly agree."
-    ],
-    "made_at": "2026-12-22T13:13:09+00:00"
-   },
-   "value_bets": [
-    {
-     "outcome": "away",
-     "book": "1xbet",
-     "price": 2.07,
-     "fair": 0.601,
-     "edge": 0.244,
-     "at": "2026-12-22T13:13:09+00:00"
-    },
-    {
-     "outcome": "home",
-     "book": "1xbet",
-     "price": 3.12,
-     "fair": 0.399,
-     "edge": 0.2449,
-     "at": "2026-12-22T13:13:09+00:00"
-    }
-   ]
-  },
-  {
-   "id": "toa_61b08628b7c2ab5ac507beb7b2991ff8",
-   "sport": "ice hockey",
-   "league": "USA NHL",
-   "home": "New York Islanders",
-   "away": "Boston Bruins",
-   "kickoff": "2026-12-23T00:08:00+00:00",
-   "odds": {
-    "1xbet": {
-     "away": 2.44,
-     "home": 2.58
-    },
-    "pinnacle": {
-     "away": 1.89,
-     "home": 2.02
-    }
-   },
-   "odds_at": {
-    "1xbet": "2026-12-22T13:13:09+00:00",
-    "pinnacle": "2026-12-22T13:13:09+00:00"
-   },
-   "last_snapshot": "2026-12-22T13:13:09+00:00",
-   "prediction": {
-    "outcome": "away",
-    "prob": 0.5166,
-    "base_prob": 0.5166,
-    "confidence": "medium",
-    "reasons": [
-     "Prediction: Boston Bruins to win, 52% chance.",
-     "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 52%; we broadly agree."
-    ],
-    "made_at": "2026-12-22T13:13:09+00:00"
-   },
-   "value_bets": [
-    {
-     "outcome": "away",
-     "book": "1xbet",
-     "price": 2.44,
-     "fair": 0.5166,
-     "edge": 0.2606,
-     "at": "2026-12-22T13:13:09+00:00"
-    },
-    {
-     "outcome": "home",
-     "book": "1xbet",
-     "price": 2.58,
-     "fair": 0.4834,
-     "edge": 0.2471,
-     "at": "2026-12-22T13:13:09+00:00"
-    }
-   ]
-  },
-  {
-   "id": "toa_0c2638b54e1604842923cc6c8940997a",
-   "sport": "ice hockey",
-   "league": "USA NHL",
-   "home": "Detroit Red Wings",
-   "away": "Toronto Maple Leafs",
-   "kickoff": "2026-12-23T00:09:00+00:00",
-   "odds": {
-    "1xbet": {
-     "away": 3.08,
-     "home": 2.12
-    },
-    "pinnacle": {
-     "away": 2.33,
-     "home": 1.68
-    }
-   },
-   "odds_at": {
-    "1xbet": "2026-12-22T13:13:09+00:00",
-    "pinnacle": "2026-12-22T13:13:09+00:00"
-   },
-   "last_snapshot": "2026-12-22T13:13:09+00:00",
-   "prediction": {
-    "outcome": "home",
-    "prob": 0.581,
-    "base_prob": 0.581,
-    "confidence": "medium",
-    "reasons": [
-     "Prediction: Detroit Red Wings to win, 58% chance.",
-     "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 58%; we broadly agree."
-    ],
-    "made_at": "2026-12-22T13:13:09+00:00"
-   },
-   "value_bets": [
-    {
-     "outcome": "away",
-     "book": "1xbet",
-     "price": 3.08,
-     "fair": 0.419,
-     "edge": 0.2904,
-     "at": "2026-12-22T13:13:09+00:00"
-    },
-    {
-     "outcome": "home",
-     "book": "1xbet",
-     "price": 2.12,
-     "fair": 0.581,
-     "edge": 0.2318,
-     "at": "2026-12-22T13:13:09+00:00"
-    }
-   ]
   },
   {
    "id": "toa_d21907eacb8c50d2d52ce084bc76c9e6",
@@ -497,10 +338,10 @@
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-22T13:13:09+00:00",
-    "pinnacle": "2026-12-22T13:13:09+00:00"
+    "1xbet": "2026-12-22T13:16:10+00:00",
+    "pinnacle": "2026-12-22T13:16:10+00:00"
    },
-   "last_snapshot": "2026-12-22T13:13:09+00:00",
+   "last_snapshot": "2026-12-22T13:16:10+00:00",
    "prediction": {
     "outcome": "away",
     "prob": 0.5026,
@@ -511,274 +352,9 @@
      "Team news: nothing found that changes the picture.",
      "Bookmakers' fair price says 50%; we broadly agree."
     ],
-    "made_at": "2026-12-22T13:13:09+00:00"
+    "made_at": "2026-12-22T13:16:10+00:00"
    },
    "value_bets": []
-  },
-  {
-   "id": "toa_afc1846227e47a2697530a805bc28b0f",
-   "sport": "ice hockey",
-   "league": "USA NHL",
-   "home": "Pittsburgh Penguins",
-   "away": "Buffalo Sabres",
-   "kickoff": "2026-12-23T00:10:00+00:00",
-   "odds": {
-    "1xbet": {
-     "away": 2.38,
-     "home": 2.61
-    },
-    "pinnacle": {
-     "away": 1.86,
-     "home": 2.05
-    }
-   },
-   "odds_at": {
-    "1xbet": "2026-12-22T13:13:09+00:00",
-    "pinnacle": "2026-12-22T13:13:09+00:00"
-   },
-   "last_snapshot": "2026-12-22T13:13:09+00:00",
-   "prediction": {
-    "outcome": "away",
-    "prob": 0.5243,
-    "base_prob": 0.5243,
-    "confidence": "medium",
-    "reasons": [
-     "Prediction: Buffalo Sabres to win, 52% chance.",
-     "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 52%; we broadly agree."
-    ],
-    "made_at": "2026-12-22T13:13:09+00:00"
-   },
-   "value_bets": [
-    {
-     "outcome": "away",
-     "book": "1xbet",
-     "price": 2.38,
-     "fair": 0.5243,
-     "edge": 0.2478,
-     "at": "2026-12-22T13:13:09+00:00"
-    },
-    {
-     "outcome": "home",
-     "book": "1xbet",
-     "price": 2.61,
-     "fair": 0.4757,
-     "edge": 0.2416,
-     "at": "2026-12-22T13:13:09+00:00"
-    }
-   ]
-  },
-  {
-   "id": "toa_ef50e8971b9ce8ebd505fdb998876cb6",
-   "sport": "ice hockey",
-   "league": "USA NHL",
-   "home": "Columbus Blue Jackets",
-   "away": "Montr\u00e9al Canadiens",
-   "kickoff": "2026-12-23T00:11:00+00:00",
-   "odds": {
-    "1xbet": {
-     "away": 2.06,
-     "home": 3.17
-    },
-    "pinnacle": {
-     "away": 1.62,
-     "home": 2.46
-    }
-   },
-   "odds_at": {
-    "1xbet": "2026-12-22T13:13:09+00:00",
-    "pinnacle": "2026-12-22T13:13:09+00:00"
-   },
-   "last_snapshot": "2026-12-22T13:13:09+00:00",
-   "prediction": {
-    "outcome": "away",
-    "prob": 0.6029,
-    "base_prob": 0.6029,
-    "confidence": "high",
-    "reasons": [
-     "Prediction: Montr\u00e9al Canadiens to win, 60% chance.",
-     "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 60%; we broadly agree."
-    ],
-    "made_at": "2026-12-22T13:13:09+00:00"
-   },
-   "value_bets": [
-    {
-     "outcome": "away",
-     "book": "1xbet",
-     "price": 2.06,
-     "fair": 0.6029,
-     "edge": 0.2421,
-     "at": "2026-12-22T13:13:09+00:00"
-    },
-    {
-     "outcome": "home",
-     "book": "1xbet",
-     "price": 3.17,
-     "fair": 0.3971,
-     "edge": 0.2587,
-     "at": "2026-12-22T13:13:09+00:00"
-    }
-   ]
-  },
-  {
-   "id": "toa_a535413087830f38978dedf89f43dde3",
-   "sport": "ice hockey",
-   "league": "USA NHL",
-   "home": "Tampa Bay Lightning",
-   "away": "St Louis Blues",
-   "kickoff": "2026-12-23T00:12:00+00:00",
-   "odds": {
-    "1xbet": {
-     "away": 3.96,
-     "home": 1.78
-    },
-    "pinnacle": {
-     "away": 2.96,
-     "home": 1.45
-    }
-   },
-   "odds_at": {
-    "1xbet": "2026-12-22T13:13:09+00:00",
-    "pinnacle": "2026-12-22T13:13:09+00:00"
-   },
-   "last_snapshot": "2026-12-22T13:13:09+00:00",
-   "prediction": {
-    "outcome": "home",
-    "prob": 0.6712,
-    "base_prob": 0.6712,
-    "confidence": "high",
-    "reasons": [
-     "Prediction: Tampa Bay Lightning to win, 67% chance.",
-     "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 67%; we broadly agree."
-    ],
-    "made_at": "2026-12-22T13:13:09+00:00"
-   },
-   "value_bets": [
-    {
-     "outcome": "away",
-     "book": "1xbet",
-     "price": 3.96,
-     "fair": 0.3288,
-     "edge": 0.302,
-     "at": "2026-12-22T13:13:09+00:00"
-    },
-    {
-     "outcome": "home",
-     "book": "1xbet",
-     "price": 1.78,
-     "fair": 0.6712,
-     "edge": 0.1947,
-     "at": "2026-12-22T13:13:09+00:00"
-    }
-   ]
-  },
-  {
-   "id": "toa_9fb25b074fb99a8d35adca47db348e82",
-   "sport": "ice hockey",
-   "league": "USA NHL",
-   "home": "Minnesota Wild",
-   "away": "Los Angeles Kings",
-   "kickoff": "2026-12-23T01:08:00+00:00",
-   "odds": {
-    "1xbet": {
-     "away": 3.48,
-     "home": 1.94
-    },
-    "pinnacle": {
-     "away": 2.66,
-     "home": 1.54
-    }
-   },
-   "odds_at": {
-    "1xbet": "2026-12-22T13:13:09+00:00",
-    "pinnacle": "2026-12-22T13:13:09+00:00"
-   },
-   "last_snapshot": "2026-12-22T13:13:09+00:00",
-   "prediction": {
-    "outcome": "home",
-    "prob": 0.6333,
-    "base_prob": 0.6333,
-    "confidence": "high",
-    "reasons": [
-     "Prediction: Minnesota Wild to win, 63% chance.",
-     "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 63%; we broadly agree."
-    ],
-    "made_at": "2026-12-22T13:13:09+00:00"
-   },
-   "value_bets": [
-    {
-     "outcome": "away",
-     "book": "1xbet",
-     "price": 3.48,
-     "fair": 0.3667,
-     "edge": 0.276,
-     "at": "2026-12-22T13:13:09+00:00"
-    },
-    {
-     "outcome": "home",
-     "book": "1xbet",
-     "price": 1.94,
-     "fair": 0.6333,
-     "edge": 0.2287,
-     "at": "2026-12-22T13:13:09+00:00"
-    }
-   ]
-  },
-  {
-   "id": "toa_9466429ee2930e9a47c2b80f1f65f44f",
-   "sport": "ice hockey",
-   "league": "USA NHL",
-   "home": "Nashville Predators",
-   "away": "Winnipeg Jets",
-   "kickoff": "2026-12-23T01:09:00+00:00",
-   "odds": {
-    "1xbet": {
-     "away": 3.02,
-     "home": 2.13
-    },
-    "pinnacle": {
-     "away": 2.38,
-     "home": 1.65
-    }
-   },
-   "odds_at": {
-    "1xbet": "2026-12-22T13:13:09+00:00",
-    "pinnacle": "2026-12-22T13:13:09+00:00"
-   },
-   "last_snapshot": "2026-12-22T13:13:09+00:00",
-   "prediction": {
-    "outcome": "home",
-    "prob": 0.5906,
-    "base_prob": 0.5906,
-    "confidence": "medium",
-    "reasons": [
-     "Prediction: Nashville Predators to win, 59% chance.",
-     "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 59%; we broadly agree."
-    ],
-    "made_at": "2026-12-22T13:13:09+00:00"
-   },
-   "value_bets": [
-    {
-     "outcome": "away",
-     "book": "1xbet",
-     "price": 3.02,
-     "fair": 0.4094,
-     "edge": 0.2365,
-     "at": "2026-12-22T13:13:09+00:00"
-    },
-    {
-     "outcome": "home",
-     "book": "1xbet",
-     "price": 2.13,
-     "fair": 0.5906,
-     "edge": 0.2579,
-     "at": "2026-12-22T13:13:09+00:00"
-    }
-   ]
   },
   {
    "id": "toa_e7cb4b3b5396a6dc9d3a7a3507fde0c9",
@@ -798,10 +374,10 @@
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-22T13:13:09+00:00",
-    "pinnacle": "2026-12-22T13:13:09+00:00"
+    "1xbet": "2026-12-22T13:16:10+00:00",
+    "pinnacle": "2026-12-22T13:16:10+00:00"
    },
-   "last_snapshot": "2026-12-22T13:13:09+00:00",
+   "last_snapshot": "2026-12-22T13:16:10+00:00",
    "prediction": {
     "outcome": "home",
     "prob": 0.5192,
@@ -812,160 +388,9 @@
      "Team news: nothing found that changes the picture.",
      "Bookmakers' fair price says 52%; we broadly agree."
     ],
-    "made_at": "2026-12-22T13:13:09+00:00"
+    "made_at": "2026-12-22T13:16:10+00:00"
    },
    "value_bets": []
-  },
-  {
-   "id": "toa_e9ce4a9543be82d7b4c60684864c9133",
-   "sport": "ice hockey",
-   "league": "USA NHL",
-   "home": "Dallas Stars",
-   "away": "Calgary Flames",
-   "kickoff": "2026-12-23T01:10:00+00:00",
-   "odds": {
-    "1xbet": {
-     "away": 4.02,
-     "home": 1.79
-    },
-    "pinnacle": {
-     "away": 3.01,
-     "home": 1.44
-    }
-   },
-   "odds_at": {
-    "1xbet": "2026-12-22T13:13:09+00:00",
-    "pinnacle": "2026-12-22T13:13:09+00:00"
-   },
-   "last_snapshot": "2026-12-22T13:13:09+00:00",
-   "prediction": {
-    "outcome": "home",
-    "prob": 0.6764,
-    "base_prob": 0.6764,
-    "confidence": "high",
-    "reasons": [
-     "Prediction: Dallas Stars to win, 68% chance.",
-     "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 68%; we broadly agree."
-    ],
-    "made_at": "2026-12-22T13:13:09+00:00"
-   },
-   "value_bets": [
-    {
-     "outcome": "home",
-     "book": "1xbet",
-     "price": 1.79,
-     "fair": 0.6764,
-     "edge": 0.2108,
-     "at": "2026-12-22T13:13:09+00:00"
-    }
-   ]
-  },
-  {
-   "id": "toa_939276de7f765940ea4224460b6b93d8",
-   "sport": "ice hockey",
-   "league": "USA NHL",
-   "home": "Anaheim Ducks",
-   "away": "Vegas Golden Knights",
-   "kickoff": "2026-12-23T02:39:20+00:00",
-   "odds": {
-    "1xbet": {
-     "away": 2.38,
-     "home": 2.6
-    },
-    "pinnacle": {
-     "away": 1.88,
-     "home": 2.03
-    }
-   },
-   "odds_at": {
-    "1xbet": "2026-12-22T13:13:09+00:00",
-    "pinnacle": "2026-12-22T13:13:09+00:00"
-   },
-   "last_snapshot": "2026-12-22T13:13:09+00:00",
-   "prediction": {
-    "outcome": "away",
-    "prob": 0.5192,
-    "base_prob": 0.5192,
-    "confidence": "medium",
-    "reasons": [
-     "Prediction: Vegas Golden Knights to win, 52% chance.",
-     "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 52%; we broadly agree."
-    ],
-    "made_at": "2026-12-22T13:13:09+00:00"
-   },
-   "value_bets": [
-    {
-     "outcome": "away",
-     "book": "1xbet",
-     "price": 2.38,
-     "fair": 0.5192,
-     "edge": 0.2357,
-     "at": "2026-12-22T13:13:09+00:00"
-    },
-    {
-     "outcome": "home",
-     "book": "1xbet",
-     "price": 2.6,
-     "fair": 0.4808,
-     "edge": 0.2501,
-     "at": "2026-12-22T13:13:09+00:00"
-    }
-   ]
-  },
-  {
-   "id": "toa_98ab16981c6f18cf5ff529680ce03413",
-   "sport": "ice hockey",
-   "league": "USA NHL",
-   "home": "Seattle Kraken",
-   "away": "San Jose Sharks",
-   "kickoff": "2026-12-23T02:40:00+00:00",
-   "odds": {
-    "1xbet": {
-     "away": 2.29,
-     "home": 2.72
-    },
-    "pinnacle": {
-     "away": 1.82,
-     "home": 2.11
-    }
-   },
-   "odds_at": {
-    "1xbet": "2026-12-22T13:13:09+00:00",
-    "pinnacle": "2026-12-22T13:13:09+00:00"
-   },
-   "last_snapshot": "2026-12-22T13:13:09+00:00",
-   "prediction": {
-    "outcome": "away",
-    "prob": 0.5369,
-    "base_prob": 0.5369,
-    "confidence": "medium",
-    "reasons": [
-     "Prediction: San Jose Sharks to win, 54% chance.",
-     "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 54%; we broadly agree."
-    ],
-    "made_at": "2026-12-22T13:13:09+00:00"
-   },
-   "value_bets": [
-    {
-     "outcome": "away",
-     "book": "1xbet",
-     "price": 2.29,
-     "fair": 0.5369,
-     "edge": 0.2295,
-     "at": "2026-12-22T13:13:09+00:00"
-    },
-    {
-     "outcome": "home",
-     "book": "1xbet",
-     "price": 2.72,
-     "fair": 0.4631,
-     "edge": 0.2596,
-     "at": "2026-12-22T13:13:09+00:00"
-    }
-   ]
   },
   {
    "id": "toa_579feb8412bfc62b1689f8f81b86796d",
@@ -985,10 +410,10 @@
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-22T13:13:09+00:00",
-    "pinnacle": "2026-12-22T13:13:09+00:00"
+    "1xbet": "2026-12-22T13:16:10+00:00",
+    "pinnacle": "2026-12-22T13:16:10+00:00"
    },
-   "last_snapshot": "2026-12-22T13:13:09+00:00",
+   "last_snapshot": "2026-12-22T13:16:10+00:00",
    "prediction": {
     "outcome": "home",
     "prob": 0.5789,
@@ -999,7 +424,7 @@
      "Team news: nothing found that changes the picture.",
      "Bookmakers' fair price says 58%; we broadly agree."
     ],
-    "made_at": "2026-12-22T13:13:09+00:00"
+    "made_at": "2026-12-22T13:16:10+00:00"
    },
    "value_bets": []
   },
@@ -1021,10 +446,10 @@
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-22T13:13:09+00:00",
-    "pinnacle": "2026-12-22T13:13:09+00:00"
+    "1xbet": "2026-12-22T13:16:10+00:00",
+    "pinnacle": "2026-12-22T13:16:10+00:00"
    },
-   "last_snapshot": "2026-12-22T13:13:09+00:00",
+   "last_snapshot": "2026-12-22T13:16:10+00:00",
    "prediction": {
     "outcome": "away",
     "prob": 0.5013,
@@ -1035,7 +460,7 @@
      "Team news: nothing found that changes the picture.",
      "Bookmakers' fair price says 50%; we broadly agree."
     ],
-    "made_at": "2026-12-22T13:13:09+00:00"
+    "made_at": "2026-12-22T13:16:10+00:00"
    },
    "value_bets": []
   },
@@ -1057,10 +482,10 @@
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-22T13:13:09+00:00",
-    "pinnacle": "2026-12-22T13:13:09+00:00"
+    "1xbet": "2026-12-22T13:16:10+00:00",
+    "pinnacle": "2026-12-22T13:16:10+00:00"
    },
-   "last_snapshot": "2026-12-22T13:13:09+00:00",
+   "last_snapshot": "2026-12-22T13:16:10+00:00",
    "prediction": {
     "outcome": "home",
     "prob": 0.5117,
@@ -1071,7 +496,7 @@
      "Team news: nothing found that changes the picture.",
      "Bookmakers' fair price says 51%; we broadly agree."
     ],
-    "made_at": "2026-12-22T13:13:09+00:00"
+    "made_at": "2026-12-22T13:16:10+00:00"
    },
    "value_bets": []
   },
@@ -1093,10 +518,10 @@
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-22T13:13:09+00:00",
-    "pinnacle": "2026-12-22T13:13:09+00:00"
+    "1xbet": "2026-12-22T13:16:10+00:00",
+    "pinnacle": "2026-12-22T13:16:10+00:00"
    },
-   "last_snapshot": "2026-12-22T13:13:09+00:00",
+   "last_snapshot": "2026-12-22T13:16:10+00:00",
    "prediction": {
     "outcome": "home",
     "prob": 0.7538,
@@ -1107,7 +532,7 @@
      "Team news: nothing found that changes the picture.",
      "Bookmakers' fair price says 75%; we broadly agree."
     ],
-    "made_at": "2026-12-22T13:13:09+00:00"
+    "made_at": "2026-12-22T13:16:10+00:00"
    },
    "value_bets": []
   },
@@ -1129,10 +554,10 @@
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-22T13:13:09+00:00",
-    "pinnacle": "2026-12-22T13:13:09+00:00"
+    "1xbet": "2026-12-22T13:16:10+00:00",
+    "pinnacle": "2026-12-22T13:16:10+00:00"
    },
-   "last_snapshot": "2026-12-22T13:13:09+00:00",
+   "last_snapshot": "2026-12-22T13:16:10+00:00",
    "prediction": {
     "outcome": "home",
     "prob": 0.5259,
@@ -1143,7 +568,7 @@
      "Team news: nothing found that changes the picture.",
      "Bookmakers' fair price says 53%; we broadly agree."
     ],
-    "made_at": "2026-12-22T13:13:09+00:00"
+    "made_at": "2026-12-22T13:16:10+00:00"
    },
    "value_bets": []
   },
@@ -1156,8 +581,8 @@
    "kickoff": "2026-12-23T19:30:00+00:00",
    "odds": {
     "1xbet": {
-     "away": 2.32,
-     "home": 1.65
+     "away": 2.39,
+     "home": 1.62
     },
     "pinnacle": {
      "away": 2.34,
@@ -1165,10 +590,10 @@
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-22T13:13:09+00:00",
-    "pinnacle": "2026-12-22T13:13:09+00:00"
+    "1xbet": "2026-12-22T13:16:10+00:00",
+    "pinnacle": "2026-12-22T13:16:10+00:00"
    },
-   "last_snapshot": "2026-12-22T13:13:09+00:00",
+   "last_snapshot": "2026-12-22T13:16:10+00:00",
    "prediction": {
     "outcome": "home",
     "prob": 0.5879,
@@ -1179,7 +604,7 @@
      "Team news: nothing found that changes the picture.",
      "Bookmakers' fair price says 59%; we broadly agree."
     ],
-    "made_at": "2026-12-22T13:13:09+00:00"
+    "made_at": "2026-12-22T13:16:10+00:00"
    },
    "value_bets": []
   },
@@ -1197,9 +622,9 @@
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-22T13:13:09+00:00"
+    "1xbet": "2026-12-22T13:16:10+00:00"
    },
-   "last_snapshot": "2026-12-22T13:13:09+00:00",
+   "last_snapshot": "2026-12-22T13:16:10+00:00",
    "prediction": {
     "outcome": "away",
     "prob": 0.5361,
@@ -1209,7 +634,7 @@
      "Prediction: San Antonio Spurs to win, 54% chance.",
      "Team news: nothing found that changes the picture."
     ],
-    "made_at": "2026-12-22T13:13:09+00:00"
+    "made_at": "2026-12-22T13:16:10+00:00"
    },
    "value_bets": []
   },
@@ -1227,9 +652,9 @@
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-22T13:13:09+00:00"
+    "1xbet": "2026-12-22T13:16:10+00:00"
    },
-   "last_snapshot": "2026-12-22T13:13:09+00:00",
+   "last_snapshot": "2026-12-22T13:16:10+00:00",
    "prediction": {
     "outcome": "home",
     "prob": 0.6565,
@@ -1239,7 +664,7 @@
      "Prediction: Boston Celtics to win, 66% chance.",
      "Team news: nothing found that changes the picture."
     ],
-    "made_at": "2026-12-22T13:13:09+00:00"
+    "made_at": "2026-12-22T13:16:10+00:00"
    },
    "value_bets": []
   },
@@ -1257,9 +682,9 @@
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-22T13:13:09+00:00"
+    "1xbet": "2026-12-22T13:16:10+00:00"
    },
-   "last_snapshot": "2026-12-22T13:13:09+00:00",
+   "last_snapshot": "2026-12-22T13:16:10+00:00",
    "prediction": {
     "outcome": "home",
     "prob": 0.7094,
@@ -1269,7 +694,7 @@
      "Prediction: Los Angeles Lakers to win, 71% chance.",
      "Team news: nothing found that changes the picture."
     ],
-    "made_at": "2026-12-22T13:13:09+00:00"
+    "made_at": "2026-12-22T13:16:10+00:00"
    },
    "value_bets": []
   },
@@ -1287,9 +712,9 @@
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-22T13:13:09+00:00"
+    "1xbet": "2026-12-22T13:16:10+00:00"
    },
-   "last_snapshot": "2026-12-22T13:13:09+00:00",
+   "last_snapshot": "2026-12-22T13:16:10+00:00",
    "prediction": {
     "outcome": "home",
     "prob": 0.5747,
@@ -1299,7 +724,7 @@
      "Prediction: Minnesota Timberwolves to win, 57% chance.",
      "Team news: nothing found that changes the picture."
     ],
-    "made_at": "2026-12-22T13:13:09+00:00"
+    "made_at": "2026-12-22T13:16:10+00:00"
    },
    "value_bets": []
   },
@@ -1317,9 +742,9 @@
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-22T13:13:09+00:00"
+    "1xbet": "2026-12-22T13:16:10+00:00"
    },
-   "last_snapshot": "2026-12-22T13:13:09+00:00",
+   "last_snapshot": "2026-12-22T13:16:10+00:00",
    "prediction": {
     "outcome": "home",
     "prob": 0.513,
@@ -1329,7 +754,7 @@
      "Prediction: Golden State Warriors to win, 51% chance.",
      "Team news: nothing found that changes the picture."
     ],
-    "made_at": "2026-12-22T13:13:09+00:00"
+    "made_at": "2026-12-22T13:16:10+00:00"
    },
    "value_bets": []
   }
