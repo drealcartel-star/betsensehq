@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T21:20:17+00:00",
+ "generated_at": "2026-12-23T09:20:24+00:00",
  "model": "sharp-fair-v1",
  "sports": {
   "basketball": {
@@ -54,7 +54,7 @@
      "clv_vs_sharp_close": null
     }
    },
-   "upcoming_or_waiting": 18
+   "upcoming_or_waiting": 33
   },
   "football": {
    "last_7_days": {
@@ -135,7 +135,7 @@
      "clv_vs_sharp_close": null
     }
    },
-   "upcoming_or_waiting": 4
+   "upcoming_or_waiting": 11
   }
  }
 }
