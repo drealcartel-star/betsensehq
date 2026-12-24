@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T09:20:25+00:00",
+ "generated_at": "2026-12-24T15:20:19+00:00",
  "model": "sharp-fair-v1",
  "sports": {
   "basketball": {
@@ -62,12 +62,12 @@
      "predictions_changed_by_news": 0
     },
     "predictions": {
-     "n": 5,
-     "hit": 0.6,
+     "n": 6,
+     "hit": 0.6667,
      "by_confidence": {
       "high": {
-       "n": 3,
-       "hit": 0.6667
+       "n": 4,
+       "hit": 0.75
       },
       "medium": {
        "n": 2,
@@ -88,12 +88,12 @@
      "predictions_changed_by_news": 0
     },
     "predictions": {
-     "n": 5,
-     "hit": 0.6,
+     "n": 6,
+     "hit": 0.6667,
      "by_confidence": {
       "high": {
-       "n": 3,
-       "hit": 0.6667
+       "n": 4,
+       "hit": 0.75
       },
       "medium": {
        "n": 2,
@@ -114,12 +114,12 @@
      "predictions_changed_by_news": 0
     },
     "predictions": {
-     "n": 5,
-     "hit": 0.6,
+     "n": 6,
+     "hit": 0.6667,
      "by_confidence": {
       "high": {
-       "n": 3,
-       "hit": 0.6667
+       "n": 4,
+       "hit": 0.75
       },
       "medium": {
        "n": 2,
@@ -135,7 +135,7 @@
      "clv_vs_sharp_close": null
     }
    },
-   "upcoming_or_waiting": 15
+   "upcoming_or_waiting": 14
   }
  }
 }
