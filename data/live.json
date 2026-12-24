@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T09:20:23+00:00",
+ "generated_at": "2026-12-24T15:20:18+00:00",
  "model": "sharp-fair-v1",
  "matches": [
   {
@@ -1172,6 +1172,16 @@
   }
  ],
  "results": [
+  {
+   "home": "SC Braga",
+   "away": "Academico de Viseu FC",
+   "league": "Portugal Liga Portugal",
+   "kickoff": "2026-12-22T18:45:00+00:00",
+   "score": "3-2",
+   "pick": "home",
+   "prob": 0.6672,
+   "result": "won"
+  },
   {
    "home": "FC Famalicao",
    "away": "FC Porto",
