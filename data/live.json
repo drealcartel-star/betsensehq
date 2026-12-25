@@ -1,43 +1,7 @@
 {
- "generated_at": "2026-12-25T15:20:08+00:00",
+ "generated_at": "2026-12-25T21:20:27+00:00",
  "model": "sharp-fair-v1",
  "matches": [
-  {
-   "id": "toa_a6555e8b7252dfb32f1817fc8c59ad83",
-   "sport": "basketball",
-   "league": "USA NBA",
-   "home": "New York Knicks",
-   "away": "San Antonio Spurs",
-   "kickoff": "2026-12-25T17:00:00+00:00",
-   "odds": {
-    "1xbet": {
-     "away": 1.51,
-     "home": 2.68
-    },
-    "pinnacle": {
-     "away": 1.49,
-     "home": 2.77
-    }
-   },
-   "odds_at": {
-    "1xbet": "2026-12-25T08:05:08+00:00",
-    "pinnacle": "2026-12-25T08:05:08+00:00"
-   },
-   "last_snapshot": "2026-12-25T08:05:08+00:00",
-   "prediction": {
-    "outcome": "away",
-    "prob": 0.6502,
-    "base_prob": 0.6502,
-    "confidence": "high",
-    "reasons": [
-     "Prediction: San Antonio Spurs to win, 65% chance.",
-     "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 65%; we broadly agree."
-    ],
-    "made_at": "2026-12-25T08:05:08+00:00"
-   },
-   "value_bets": []
-  },
   {
    "id": "toa_d60e7fc0690e4dff121a086395e24de4",
    "sport": "basketball",
