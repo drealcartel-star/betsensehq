@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T15:20:19+00:00",
+ "generated_at": "2026-12-28T21:20:14+00:00",
  "model": "sharp-fair-v1",
  "sports": {
   "basketball": {
@@ -62,16 +62,12 @@
      "predictions_changed_by_news": 0
     },
     "predictions": {
-     "n": 6,
-     "hit": 0.6667,
+     "n": 1,
+     "hit": 1.0,
      "by_confidence": {
       "high": {
-       "n": 4,
-       "hit": 0.75
-      },
-      "medium": {
-       "n": 2,
-       "hit": 0.5
+       "n": 1,
+       "hit": 1.0
       }
      }
     },
