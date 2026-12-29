@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T15:20:16+00:00",
+ "generated_at": "2026-12-29T21:20:25+00:00",
  "model": "sharp-fair-v1",
  "sports": {
   "basketball": {
@@ -54,7 +54,7 @@
      "clv_vs_sharp_close": null
     }
    },
-   "upcoming_or_waiting": 48
+   "upcoming_or_waiting": 46
   },
   "football": {
    "last_7_days": {
@@ -62,12 +62,12 @@
      "predictions_changed_by_news": 0
     },
     "predictions": {
-     "n": 15,
-     "hit": 0.6667,
+     "n": 14,
+     "hit": 0.6429,
      "by_confidence": {
       "high": {
-       "n": 4,
-       "hit": 0.5
+       "n": 3,
+       "hit": 0.3333
       },
       "medium": {
        "n": 10,
