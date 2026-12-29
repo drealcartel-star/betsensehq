@@ -1,171 +1,7 @@
 {
- "generated_at": "2026-12-29T15:20:13+00:00",
+ "generated_at": "2026-12-29T21:20:23+00:00",
  "model": "sharp-fair-v1",
  "matches": [
-  {
-   "id": "toa_0cda7990f86a6e800ba4b37f779cd4a7",
-   "sport": "basketball",
-   "league": "Europe EuroLeague",
-   "home": "Fenerbahce SK",
-   "away": "Panathinaikos",
-   "kickoff": "2026-12-29T17:45:00+00:00",
-   "odds": {
-    "1xbet": {
-     "away": 2.54,
-     "home": 1.56
-    },
-    "pinnacle": {
-     "away": 2.5,
-     "home": 1.56
-    }
-   },
-   "odds_at": {
-    "1xbet": "2026-12-29T08:05:09+00:00",
-    "pinnacle": "2026-12-29T08:05:09+00:00"
-   },
-   "last_snapshot": "2026-12-29T08:05:09+00:00",
-   "prediction": {
-    "outcome": "home",
-    "prob": 0.6158,
-    "base_prob": 0.6158,
-    "confidence": "high",
-    "reasons": [
-     "Prediction: Fenerbahce SK to win, 62% chance.",
-     "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 62%; we broadly agree."
-    ],
-    "made_at": "2026-12-29T08:05:09+00:00"
-   },
-   "value_bets": []
-  },
-  {
-   "id": "id1000023872531090",
-   "sport": "football",
-   "league": "Portugal Liga Portugal",
-   "home": "Casa Pia Lisbon",
-   "away": "FC Famalicao",
-   "kickoff": "2026-12-29T18:45:00+00:00",
-   "odds": {
-    "1xbet": {
-     "away": 2.502,
-     "draw": 3.375,
-     "home": 2.982
-    },
-    "betway": {
-     "away": 2.5,
-     "draw": 3.2,
-     "home": 2.75
-    },
-    "betwinner": {
-     "away": 2.45,
-     "draw": 3.3,
-     "home": 2.92
-    },
-    "pinnacle": {
-     "away": 2.63,
-     "draw": 3.26,
-     "home": 2.92
-    }
-   },
-   "odds_at": {
-    "1xbet": "2026-12-29T08:05:09+00:00",
-    "betway": "2026-12-29T08:05:09+00:00",
-    "betwinner": "2026-12-29T08:05:09+00:00",
-    "pinnacle": "2026-12-29T08:05:09+00:00"
-   },
-   "last_snapshot": "2026-12-29T08:05:09+00:00",
-   "prediction": {
-    "outcome": "away",
-    "prob": 0.3694,
-    "base_prob": 0.3694,
-    "confidence": "low",
-    "reasons": [
-     "Prediction: FC Famalicao to win, 37% chance.",
-     "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 37%; we broadly agree."
-    ],
-    "made_at": "2026-12-29T08:05:09+00:00"
-   },
-   "value_bets": [],
-   "insights": [
-    [
-     "Why the price",
-     "FC Famalicao have a better league record, a strong away record, which offsets Casa Pia Lisbon's home advantage."
-    ],
-    [
-     "Table",
-     "Casa Pia Lisbon 16th (11 pts from 15), FC Famalicao 10th (17 pts from 15)."
-    ],
-    [
-     "Recent form",
-     "last 5: Casa Pia Lisbon DDDLD (4 pts), FC Famalicao WLWDL (7 pts)."
-    ],
-    [
-     "Home / away",
-     "Casa Pia Lisbon at home W0 D1 L6; FC Famalicao away W2 D3 L3."
-    ],
-    [
-     "Goals per game",
-     "Casa Pia Lisbon 0.7 scored, 1.7 conceded; FC Famalicao 1.5 scored, 1.7 conceded."
-    ],
-    [
-     "Chances (xG)",
-     "Casa Pia Lisbon create 1.0 and allow 1.6 a game; FC Famalicao create 1.0 and allow 1.5."
-    ],
-    [
-     "Head to head",
-     "last 2: Casa Pia Lisbon 0 wins, 1 draw, FC Famalicao 1 win (latest FC Famalicao 2-0 Casa Pia Lisbon, Feb 2026)."
-    ]
-   ],
-   "stats": {
-    "code": "P1",
-    "home_pos": 16,
-    "away_pos": 10,
-    "home_form": "DDDLD",
-    "away_form": "WLWDL",
-    "h2h": [
-     0,
-     1,
-     1
-    ]
-   }
-  },
-  {
-   "id": "toa_8ff0ddaa3bc2eb1acfb6044f4c568595",
-   "sport": "basketball",
-   "league": "Europe EuroLeague",
-   "home": "Hapoel Tel Aviv",
-   "away": "Maccabi Tel Aviv",
-   "kickoff": "2026-12-29T19:00:00+00:00",
-   "odds": {
-    "1xbet": {
-     "away": 3.23,
-     "home": 1.38
-    },
-    "pinnacle": {
-     "away": 3.39,
-     "home": 1.34
-    }
-   },
-   "odds_at": {
-    "1xbet": "2026-12-29T08:05:09+00:00",
-    "pinnacle": "2026-12-29T08:05:09+00:00"
-   },
-   "last_snapshot": "2026-12-29T08:05:09+00:00",
-   "prediction": {
-    "outcome": "home",
-    "prob": 0.7167,
-    "base_prob": 0.7167,
-    "confidence": "high",
-    "reasons": [
-     "Prediction: Hapoel Tel Aviv to win, 72% chance.",
-     "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 72%; we broadly agree."
-    ],
-    "made_at": "2026-12-29T08:05:09+00:00"
-   },
-   "value_bets": []
-  },
   {
    "id": "id1000001772221546",
    "sport": "football",
@@ -222,31 +58,31 @@
     ],
     [
      "Table",
-     "Hull City 9th (24 pts from 16), Leeds United 5th (27 pts from 16)."
+     "Hull City 9th (25 pts from 17), Leeds United 6th (27 pts from 17)."
     ],
     [
      "Recent form",
-     "last 5: Hull City WDWWL (10 pts), Leeds United WLWDW (10 pts)."
+     "last 5: Hull City DWWLD (8 pts), Leeds United LWDWL (7 pts)."
     ],
     [
      "Home / away",
-     "Hull City at home W3 D5 L0; Leeds United away W2 D3 L3."
+     "Hull City at home W3 D6 L0; Leeds United away W2 D3 L4."
     ],
     [
      "Goals per game",
-     "Hull City 1.4 scored, 1.0 conceded; Leeds United 1.4 scored, 0.8 conceded."
+     "Hull City 1.4 scored, 1.0 conceded; Leeds United 1.3 scored, 0.8 conceded."
     ],
     [
      "Chances (xG)",
-     "Hull City create 1.1 and allow 1.5 a game; Leeds United create 1.6 and allow 1.1."
+     "Hull City create 1.1 and allow 1.6 a game; Leeds United create 1.5 and allow 1.1."
     ]
    ],
    "stats": {
     "code": "E0",
     "home_pos": 9,
-    "away_pos": 5,
-    "home_form": "WDWWL",
-    "away_form": "WLWDW",
+    "away_pos": 6,
+    "home_form": "DWWLD",
+    "away_form": "LWDWL",
     "h2h": [
      0,
      0,
@@ -315,23 +151,23 @@
    "insights": [
     [
      "Why the price",
-     "Brighton & Hove Albion have a better league record, better underlying numbers (xG), which offsets Tottenham Hotspur's home advantage."
+     "Brighton & Hove Albion have a better league record, better recent form, better underlying numbers (xG), which offsets Tottenham Hotspur's home advantage."
     ],
     [
      "Table",
-     "Tottenham Hotspur 12th (20 pts from 16), Brighton & Hove Albion 3rd (30 pts from 16)."
+     "Tottenham Hotspur 11th (23 pts from 17), Brighton & Hove Albion 3rd (33 pts from 17)."
     ],
     [
      "Recent form",
-     "last 5: Tottenham Hotspur WDDLL (5 pts), Brighton & Hove Albion LDDWW (8 pts)."
+     "last 5: Tottenham Hotspur DDLLW (5 pts), Brighton & Hove Albion DDWWW (11 pts)."
     ],
     [
      "Home / away",
-     "Tottenham Hotspur at home W3 D3 L2; Brighton & Hove Albion away W3 D2 L3."
+     "Tottenham Hotspur at home W4 D3 L2; Brighton & Hove Albion away W4 D2 L3."
     ],
     [
      "Goals per game",
-     "Tottenham Hotspur 1.1 scored, 1.1 conceded; Brighton & Hove Albion 2.0 scored, 0.7 conceded."
+     "Tottenham Hotspur 1.1 scored, 1.0 conceded; Brighton & Hove Albion 2.1 scored, 0.6 conceded."
     ],
     [
      "Chances (xG)",
@@ -344,10 +180,10 @@
    ],
    "stats": {
     "code": "E0",
-    "home_pos": 12,
+    "home_pos": 11,
     "away_pos": 3,
-    "home_form": "WDDLL",
-    "away_form": "LDDWW",
+    "home_form": "DDLLW",
+    "away_form": "DDWWW",
     "h2h": [
      0,
      2,
@@ -519,23 +355,23 @@
     ],
     [
      "Table",
-     "Everton FC 14th (18 pts from 16), Manchester City 2nd (31 pts from 16)."
+     "Everton FC 14th (18 pts from 17), Manchester City 2nd (34 pts from 17)."
     ],
     [
      "Recent form",
-     "last 5: Everton FC DLDLL (2 pts), Manchester City DWDDW (9 pts)."
+     "last 5: Everton FC LDLLL (1 pts), Manchester City WDDWW (11 pts)."
     ],
     [
      "Home / away",
-     "Everton FC at home W3 D3 L1; Manchester City away W3 D2 L2."
+     "Everton FC at home W3 D3 L2; Manchester City away W4 D2 L2."
     ],
     [
      "Goals per game",
-     "Everton FC 1.1 scored, 1.4 conceded; Manchester City 2.0 scored, 1.3 conceded."
+     "Everton FC 1.1 scored, 1.5 conceded; Manchester City 2.0 scored, 1.3 conceded."
     ],
     [
      "Chances (xG)",
-     "Everton FC create 1.3 and allow 1.7 a game; Manchester City create 2.0 and allow 1.2."
+     "Everton FC create 1.3 and allow 1.6 a game; Manchester City create 2.0 and allow 1.2."
     ],
     [
      "Head to head",
@@ -546,8 +382,8 @@
     "code": "E0",
     "home_pos": 14,
     "away_pos": 2,
-    "home_form": "DLDLL",
-    "away_form": "DWDDW",
+    "home_form": "LDLLL",
+    "away_form": "WDDWW",
     "h2h": [
      0,
      1,
@@ -1071,35 +907,35 @@
    "insights": [
     [
      "Why the price",
-     "Brentford FC have a better league record, better recent form, better underlying numbers (xG), which offsets Coventry City's home advantage."
+     "Brentford FC have a better league record, better underlying numbers (xG), which offsets Coventry City's home advantage."
     ],
     [
      "Table",
-     "Coventry City 15th (16 pts from 16), Brentford FC 6th (25 pts from 16)."
+     "Coventry City 16th (16 pts from 17), Brentford FC 7th (26 pts from 17)."
     ],
     [
      "Recent form",
-     "last 5: Coventry City LWLLD (4 pts), Brentford FC WDDWL (8 pts)."
+     "last 5: Coventry City WLLDL (4 pts), Brentford FC DDWLD (6 pts)."
     ],
     [
      "Home / away",
-     "Coventry City at home W4 D0 L4; Brentford FC away W2 D4 L1."
+     "Coventry City at home W4 D0 L5; Brentford FC away W2 D5 L1."
     ],
     [
      "Goals per game",
-     "Coventry City 1.1 scored, 2.1 conceded; Brentford FC 1.8 scored, 1.1 conceded."
+     "Coventry City 1.1 scored, 2.2 conceded; Brentford FC 1.7 scored, 1.0 conceded."
     ],
     [
      "Chances (xG)",
-     "Coventry City create 1.1 and allow 1.8 a game; Brentford FC create 1.7 and allow 1.6."
+     "Coventry City create 1.1 and allow 1.8 a game; Brentford FC create 1.6 and allow 1.6."
     ]
    ],
    "stats": {
     "code": "E0",
-    "home_pos": 15,
-    "away_pos": 6,
-    "home_form": "LWLLD",
-    "away_form": "WDDWL",
+    "home_pos": 16,
+    "away_pos": 7,
+    "home_form": "WLLDL",
+    "away_form": "DDWLD",
     "h2h": [
      0,
      0,
@@ -1161,27 +997,27 @@
    "insights": [
     [
      "Why the price",
-     "AFC Bournemouth have a better league record, a strong away record, better underlying numbers (xG), which offsets Crystal Palace's home advantage."
+     "Mixed picture: Crystal Palace have better recent form; AFC Bournemouth have a better league record, better underlying numbers (xG). With home advantage counted, bookmakers make AFC Bournemouth slight favourites."
     ],
     [
      "Table",
-     "Crystal Palace 18th (12 pts from 16), AFC Bournemouth 11th (23 pts from 16)."
+     "Crystal Palace 19th (13 pts from 17), AFC Bournemouth 12th (23 pts from 17)."
     ],
     [
      "Recent form",
-     "last 5: Crystal Palace LLDWD (5 pts), AFC Bournemouth WDLLD (5 pts)."
+     "last 5: Crystal Palace LDWDD (6 pts), AFC Bournemouth DLLDL (2 pts)."
     ],
     [
      "Home / away",
-     "Crystal Palace at home W2 D0 L5; AFC Bournemouth away W3 D1 L3."
+     "Crystal Palace at home W2 D1 L5; AFC Bournemouth away W3 D1 L4."
     ],
     [
      "Goals per game",
-     "Crystal Palace 1.4 scored, 2.4 conceded; AFC Bournemouth 1.4 scored, 1.4 conceded."
+     "Crystal Palace 1.4 scored, 2.3 conceded; AFC Bournemouth 1.3 scored, 1.4 conceded."
     ],
     [
      "Chances (xG)",
-     "Crystal Palace create 1.3 and allow 2.1 a game; AFC Bournemouth create 1.8 and allow 1.4."
+     "Crystal Palace create 1.3 and allow 2.0 a game; AFC Bournemouth create 1.8 and allow 1.4."
     ],
     [
      "Head to head",
@@ -1190,10 +1026,10 @@
    ],
    "stats": {
     "code": "E0",
-    "home_pos": 18,
-    "away_pos": 11,
-    "home_form": "LLDWD",
-    "away_form": "WDLLD",
+    "home_pos": 19,
+    "away_pos": 12,
+    "home_form": "LDWDD",
+    "away_form": "DLLDL",
     "h2h": [
      0,
      1,
@@ -1257,23 +1093,23 @@
     ],
     [
      "Table",
-     "Fulham FC 17th (13 pts from 16), Arsenal FC 1st (37 pts from 16)."
+     "Fulham FC 18th (13 pts from 17), Arsenal FC 1st (38 pts from 17)."
     ],
     [
      "Recent form",
-     "last 5: Fulham FC LDDLL (2 pts), Arsenal FC DDDWW (9 pts)."
+     "last 5: Fulham FC DDLLL (2 pts), Arsenal FC DDWWD (9 pts)."
     ],
     [
      "Home / away",
-     "Fulham FC at home W1 D2 L4; Arsenal FC away W4 D3 L1."
+     "Fulham FC at home W1 D2 L5; Arsenal FC away W4 D4 L1."
     ],
     [
      "Goals per game",
-     "Fulham FC 0.9 scored, 1.4 conceded; Arsenal FC 1.8 scored, 0.9 conceded."
+     "Fulham FC 0.9 scored, 1.6 conceded; Arsenal FC 1.7 scored, 0.9 conceded."
     ],
     [
      "Chances (xG)",
-     "Fulham FC create 1.3 and allow 1.6 a game; Arsenal FC create 1.8 and allow 1.1."
+     "Fulham FC create 1.3 and allow 1.7 a game; Arsenal FC create 1.7 and allow 1.1."
     ],
     [
      "Head to head",
@@ -1282,10 +1118,10 @@
    ],
    "stats": {
     "code": "E0",
-    "home_pos": 17,
+    "home_pos": 18,
     "away_pos": 1,
-    "home_form": "LDDLL",
-    "away_form": "DDDWW",
+    "home_form": "DDLLL",
+    "away_form": "DDWWD",
     "h2h": [
      0,
      0,
@@ -1349,23 +1185,23 @@
     ],
     [
      "Table",
-     "Manchester United 20th (11 pts from 16), Sunderland AFC 16th (14 pts from 16)."
+     "Manchester United 17th (14 pts from 17), Sunderland AFC 15th (17 pts from 17)."
     ],
     [
      "Recent form",
-     "last 5: Manchester United LLWLL (3 pts), Sunderland AFC LLWDD (5 pts)."
+     "last 5: Manchester United LWLLW (6 pts), Sunderland AFC LWDDW (8 pts)."
     ],
     [
      "Home / away",
-     "Manchester United at home W2 D2 L3; Sunderland AFC away W1 D2 L5."
+     "Manchester United at home W3 D2 L3; Sunderland AFC away W2 D2 L5."
     ],
     [
      "Goals per game",
-     "Manchester United 1.3 scored, 2.2 conceded; Sunderland AFC 0.9 scored, 1.6 conceded."
+     "Manchester United 1.4 scored, 2.1 conceded; Sunderland AFC 0.9 scored, 1.5 conceded."
     ],
     [
      "Chances (xG)",
-     "Manchester United create 1.9 and allow 1.9 a game; Sunderland AFC create 1.4 and allow 1.6."
+     "Manchester United create 1.8 and allow 1.9 a game; Sunderland AFC create 1.3 and allow 1.6."
     ],
     [
      "Head to head",
@@ -1374,10 +1210,10 @@
    ],
    "stats": {
     "code": "E0",
-    "home_pos": 20,
-    "away_pos": 16,
-    "home_form": "LLWLL",
-    "away_form": "LLWDD",
+    "home_pos": 17,
+    "away_pos": 15,
+    "home_form": "LWLLW",
+    "away_form": "LWDDW",
     "h2h": [
      1,
      1,
@@ -1441,23 +1277,23 @@
     ],
     [
      "Table",
-     "Newcastle United 8th (25 pts from 16), Nottingham Forest 13th (18 pts from 16)."
+     "Newcastle United 10th (25 pts from 17), Nottingham Forest 13th (18 pts from 17)."
     ],
     [
      "Recent form",
-     "last 5: Newcastle United WWLWW (12 pts), Nottingham Forest WDDDW (9 pts)."
+     "last 5: Newcastle United WLWWL (9 pts), Nottingham Forest DDDWL (6 pts)."
     ],
     [
      "Home / away",
-     "Newcastle United at home W2 D3 L3; Nottingham Forest away W1 D4 L3."
+     "Newcastle United at home W2 D3 L4; Nottingham Forest away W1 D4 L4."
     ],
     [
      "Goals per game",
-     "Newcastle United 1.6 scored, 1.3 conceded; Nottingham Forest 1.1 scored, 1.3 conceded."
+     "Newcastle United 1.5 scored, 1.4 conceded; Nottingham Forest 1.0 scored, 1.4 conceded."
     ],
     [
      "Chances (xG)",
-     "Newcastle United create 1.3 and allow 1.5 a game; Nottingham Forest create 1.7 and allow 1.4."
+     "Newcastle United create 1.3 and allow 1.6 a game; Nottingham Forest create 1.6 and allow 1.3."
     ],
     [
      "Head to head",
@@ -1466,10 +1302,10 @@
    ],
    "stats": {
     "code": "E0",
-    "home_pos": 8,
+    "home_pos": 10,
     "away_pos": 13,
-    "home_form": "WWLWW",
-    "away_form": "WDDDW",
+    "home_form": "WLWWL",
+    "away_form": "DDDWL",
     "h2h": [
      1,
      1,
@@ -1589,19 +1425,19 @@
    "insights": [
     [
      "Why the price",
-     "Liverpool FC have a better league record, a strong away record, better underlying numbers (xG), which offsets Aston Villa's home advantage."
+     "Mixed picture: Aston Villa have better recent form; Liverpool FC have a strong away record, better underlying numbers (xG). With home advantage counted, bookmakers make Liverpool FC slight favourites."
     ],
     [
      "Table",
-     "Aston Villa 7th (25 pts from 16), Liverpool FC 4th (29 pts from 16)."
+     "Aston Villa 5th (28 pts from 17), Liverpool FC 4th (30 pts from 17)."
     ],
     [
      "Recent form",
-     "last 5: Aston Villa DWDWW (11 pts), Liverpool FC DWLDW (8 pts)."
+     "last 5: Aston Villa WDWWW (13 pts), Liverpool FC WLDWD (8 pts)."
     ],
     [
      "Home / away",
-     "Aston Villa at home W2 D4 L2; Liverpool FC away W4 D2 L1."
+     "Aston Villa at home W3 D4 L2; Liverpool FC away W4 D3 L1."
     ],
     [
      "Goals per game",
@@ -1609,7 +1445,7 @@
     ],
     [
      "Chances (xG)",
-     "Aston Villa create 1.6 and allow 1.5 a game; Liverpool FC create 1.8 and allow 1.3."
+     "Aston Villa create 1.6 and allow 1.5 a game; Liverpool FC create 1.9 and allow 1.3."
     ],
     [
      "Head to head",
@@ -1618,10 +1454,10 @@
    ],
    "stats": {
     "code": "E0",
-    "home_pos": 7,
+    "home_pos": 5,
     "away_pos": 4,
-    "home_form": "DWDWW",
-    "away_form": "DWLDW",
+    "home_form": "WDWWW",
+    "away_form": "WLDWD",
     "h2h": [
      1,
      0,
@@ -1685,31 +1521,31 @@
     ],
     [
      "Table",
-     "Ipswich Town 19th (12 pts from 16), Chelsea FC 10th (23 pts from 16)."
+     "Ipswich Town 20th (13 pts from 17), Chelsea FC 8th (26 pts from 17)."
     ],
     [
      "Recent form",
-     "last 5: Ipswich Town DLLLL (1 pts), Chelsea FC LWWDL (7 pts)."
+     "last 5: Ipswich Town LLLLD (1 pts), Chelsea FC WWDLW (10 pts)."
     ],
     [
      "Home / away",
-     "Ipswich Town at home W2 D2 L3; Chelsea FC away W2 D1 L4."
+     "Ipswich Town at home W2 D3 L3; Chelsea FC away W3 D1 L4."
     ],
     [
      "Goals per game",
-     "Ipswich Town 1.1 scored, 2.2 conceded; Chelsea FC 1.9 scored, 1.8 conceded."
+     "Ipswich Town 1.1 scored, 2.1 conceded; Chelsea FC 1.9 scored, 1.8 conceded."
     ],
     [
      "Chances (xG)",
-     "Ipswich Town create 1.1 and allow 2.0 a game; Chelsea FC create 1.4 and allow 1.6."
+     "Ipswich Town create 1.1 and allow 1.9 a game; Chelsea FC create 1.4 and allow 1.6."
     ]
    ],
    "stats": {
     "code": "E0",
-    "home_pos": 19,
-    "away_pos": 10,
-    "home_form": "DLLLL",
-    "away_form": "LWWDL",
+    "home_pos": 20,
+    "away_pos": 8,
+    "home_form": "LLLLD",
+    "away_form": "WWDLW",
     "h2h": [
      0,
      0,
@@ -2165,11 +2001,11 @@
     ],
     [
      "Table",
-     "Leeds United 5th (27 pts from 16), Everton FC 14th (18 pts from 16)."
+     "Leeds United 6th (27 pts from 17), Everton FC 14th (18 pts from 17)."
     ],
     [
      "Recent form",
-     "last 5: Leeds United WLWDW (10 pts), Everton FC DLDLL (2 pts)."
+     "last 5: Leeds United LWDWL (7 pts), Everton FC LDLLL (1 pts)."
     ],
     [
      "Home / away",
@@ -2177,11 +2013,11 @@
     ],
     [
      "Goals per game",
-     "Leeds United 1.4 scored, 0.8 conceded; Everton FC 1.1 scored, 1.4 conceded."
+     "Leeds United 1.3 scored, 0.8 conceded; Everton FC 1.1 scored, 1.5 conceded."
     ],
     [
      "Chances (xG)",
-     "Leeds United create 1.6 and allow 1.1 a game; Everton FC create 1.3 and allow 1.7."
+     "Leeds United create 1.5 and allow 1.1 a game; Everton FC create 1.3 and allow 1.6."
     ],
     [
      "Head to head",
@@ -2190,10 +2026,10 @@
    ],
    "stats": {
     "code": "E0",
-    "home_pos": 5,
+    "home_pos": 6,
     "away_pos": 14,
-    "home_form": "WLWDW",
-    "away_form": "DLDLL",
+    "home_form": "LWDWL",
+    "away_form": "LDLLL",
     "h2h": [
      1,
      1,
