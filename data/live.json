@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T09:20:17+00:00",
+ "generated_at": "2026-12-29T15:20:13+00:00",
  "model": "sharp-fair-v1",
  "matches": [
   {
@@ -2203,6 +2203,146 @@
   }
  ],
  "results": [
+  {
+   "home": "FC Porto",
+   "away": "Nacional da Madeira",
+   "league": "Portugal Liga Portugal",
+   "kickoff": "2026-12-28T20:45:00+00:00",
+   "score": "3-1",
+   "pick": "home",
+   "prob": 0.8765,
+   "result": "won"
+  },
+  {
+   "home": "Gil Vicente Barcelos",
+   "away": "FC Arouca",
+   "league": "Portugal Liga Portugal",
+   "kickoff": "2026-12-28T18:45:00+00:00",
+   "score": "1-1",
+   "pick": "home",
+   "prob": 0.4685,
+   "result": "lost"
+  },
+  {
+   "home": "Maritimo Madeira",
+   "away": "SC Braga",
+   "league": "Portugal Liga Portugal",
+   "kickoff": "2026-12-28T18:00:00+00:00",
+   "score": "0-2",
+   "pick": "away",
+   "prob": 0.5774,
+   "result": "won"
+  },
+  {
+   "home": "Crystal Palace",
+   "away": "Arsenal FC",
+   "league": "England Premier League",
+   "kickoff": "2026-12-27T19:00:00+00:00",
+   "score": "1-1",
+   "pick": "away",
+   "prob": 0.6908,
+   "result": "lost"
+  },
+  {
+   "home": "Manchester United",
+   "away": "Nottingham Forest",
+   "league": "England Premier League",
+   "kickoff": "2026-12-27T16:30:00+00:00",
+   "score": "2-0",
+   "pick": "home",
+   "prob": 0.4645,
+   "result": "won"
+  },
+  {
+   "home": "Santa Clara Azores",
+   "away": "Estrela Amadora",
+   "league": "Portugal Liga Portugal",
+   "kickoff": "2026-12-27T15:30:00+00:00",
+   "score": "4-0",
+   "pick": "home",
+   "prob": 0.4986,
+   "result": "won"
+  },
+  {
+   "home": "Coventry City",
+   "away": "Chelsea FC",
+   "league": "England Premier League",
+   "kickoff": "2026-12-27T14:00:00+00:00",
+   "score": "1-3",
+   "pick": "away",
+   "prob": 0.5874,
+   "result": "won"
+  },
+  {
+   "home": "Newcastle United",
+   "away": "Manchester City",
+   "league": "England Premier League",
+   "kickoff": "2026-12-26T20:00:00+00:00",
+   "score": "1-2",
+   "pick": "away",
+   "prob": 0.4918,
+   "result": "won"
+  },
+  {
+   "home": "Hull City",
+   "away": "Liverpool FC",
+   "league": "England Premier League",
+   "kickoff": "2026-12-26T17:30:00+00:00",
+   "score": "1-1",
+   "pick": "away",
+   "prob": 0.6594,
+   "result": "lost"
+  },
+  {
+   "home": "Everton FC",
+   "away": "Sunderland AFC",
+   "league": "England Premier League",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "score": "0-2",
+   "pick": "home",
+   "prob": 0.4966,
+   "result": "lost"
+  },
+  {
+   "home": "Fulham FC",
+   "away": "Brighton & Hove Albion",
+   "league": "England Premier League",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "score": "0-4",
+   "pick": "away",
+   "prob": 0.533,
+   "result": "won"
+  },
+  {
+   "home": "Ipswich Town",
+   "away": "Brentford FC",
+   "league": "England Premier League",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "score": "0-0",
+   "pick": "away",
+   "prob": 0.561,
+   "result": "lost"
+  },
+  {
+   "home": "Tottenham Hotspur",
+   "away": "AFC Bournemouth",
+   "league": "England Premier League",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "score": "1-0",
+   "pick": "home",
+   "prob": 0.4206,
+   "result": "won"
+  },
+  {
+   "home": "Aston Villa",
+   "away": "Leeds United",
+   "league": "England Premier League",
+   "kickoff": "2026-12-26T12:30:00+00:00",
+   "score": "2-0",
+   "pick": "home",
+   "prob": 0.4533,
+   "result": "won"
+  },
   {
    "home": "SC Braga",
    "away": "Academico de Viseu FC",
