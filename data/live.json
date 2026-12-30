@@ -1,115 +1,7 @@
 {
- "generated_at": "2026-12-30T15:20:17+00:00",
+ "generated_at": "2026-12-30T21:20:12+00:00",
  "model": "sharp-fair-v1",
  "matches": [
-  {
-   "id": "toa_203d275cfb5d9df0f71128509ef9bef8",
-   "sport": "basketball",
-   "league": "Europe EuroLeague",
-   "home": "Anadolu Efes",
-   "away": "FC Barcelona B\u00e0squet",
-   "kickoff": "2026-12-30T17:30:00+00:00",
-   "odds": {
-    "1xbet": {
-     "away": 2.43,
-     "home": 1.6
-    },
-    "pinnacle": {
-     "away": 2.53,
-     "home": 1.55
-    }
-   },
-   "odds_at": {
-    "1xbet": "2026-12-30T08:05:08+00:00",
-    "pinnacle": "2026-12-30T08:05:08+00:00"
-   },
-   "last_snapshot": "2026-12-30T08:05:08+00:00",
-   "prediction": {
-    "outcome": "home",
-    "prob": 0.6201,
-    "base_prob": 0.6201,
-    "confidence": "high",
-    "reasons": [
-     "Prediction: Anadolu Efes to win, 62% chance.",
-     "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 62%; we broadly agree."
-    ],
-    "made_at": "2026-12-30T08:05:08+00:00"
-   },
-   "value_bets": []
-  },
-  {
-   "id": "toa_4e95ffcf3172f1913a2f19055a53c1a3",
-   "sport": "basketball",
-   "league": "Europe EuroLeague",
-   "home": "ASVEL Lyon Villeurbanne",
-   "away": "Olympiacos",
-   "kickoff": "2026-12-30T19:00:00+00:00",
-   "odds": {
-    "1xbet": {
-     "away": 1.18,
-     "home": 5.31
-    },
-    "pinnacle": {
-     "away": 1.14,
-     "home": 6.31
-    }
-   },
-   "odds_at": {
-    "1xbet": "2026-12-30T08:05:08+00:00",
-    "pinnacle": "2026-12-30T08:05:08+00:00"
-   },
-   "last_snapshot": "2026-12-30T08:05:08+00:00",
-   "prediction": {
-    "outcome": "away",
-    "prob": 0.847,
-    "base_prob": 0.847,
-    "confidence": "high",
-    "reasons": [
-     "Prediction: Olympiacos to win, 85% chance.",
-     "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 85%; we broadly agree."
-    ],
-    "made_at": "2026-12-30T08:05:08+00:00"
-   },
-   "value_bets": []
-  },
-  {
-   "id": "toa_1ed684c85a453acdae58f39ac0351b4d",
-   "sport": "basketball",
-   "league": "Europe EuroLeague",
-   "home": "FC Bayern M\u00fcnchen",
-   "away": "Be\u015fikta\u015f J.K.",
-   "kickoff": "2026-12-30T19:00:00+00:00",
-   "odds": {
-    "1xbet": {
-     "away": 2.86,
-     "home": 1.46
-    },
-    "pinnacle": {
-     "away": 2.96,
-     "home": 1.43
-    }
-   },
-   "odds_at": {
-    "1xbet": "2026-12-30T08:05:08+00:00",
-    "pinnacle": "2026-12-30T08:05:08+00:00"
-   },
-   "last_snapshot": "2026-12-30T08:05:08+00:00",
-   "prediction": {
-    "outcome": "home",
-    "prob": 0.6743,
-    "base_prob": 0.6743,
-    "confidence": "high",
-    "reasons": [
-     "Prediction: FC Bayern M\u00fcnchen to win, 67% chance.",
-     "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 67%; we broadly agree."
-    ],
-    "made_at": "2026-12-30T08:05:08+00:00"
-   },
-   "value_bets": []
-  },
   {
    "id": "id1000001772221538",
    "sport": "football",
@@ -2990,7 +2882,49 @@
     ],
     "made_at": "2026-12-30T08:05:08+00:00"
    },
-   "value_bets": []
+   "value_bets": [],
+   "insights": [
+    [
+     "Why the price",
+     "FC Barcelona have a better league record, a strong away record, better recent form, better underlying numbers (xG), which offsets Espanyol Barcelona's home advantage."
+    ],
+    [
+     "Table",
+     "Espanyol Barcelona 10th (21 pts from 17), FC Barcelona 1st (51 pts from 18)."
+    ],
+    [
+     "Recent form",
+     "last 5: Espanyol Barcelona WDDDW (9 pts), FC Barcelona WWWWW (15 pts)."
+    ],
+    [
+     "Home / away",
+     "Espanyol Barcelona at home W1 D4 L3; FC Barcelona away W8 D0 L0."
+    ],
+    [
+     "Goals per game",
+     "Espanyol Barcelona 1.1 scored, 1.0 conceded; FC Barcelona 3.9 scored, 1.0 conceded."
+    ],
+    [
+     "Chances (xG)",
+     "Espanyol Barcelona create 1.1 and allow 1.3 a game; FC Barcelona create 3.2 and allow 1.0."
+    ],
+    [
+     "Head to head",
+     "last 2: Espanyol Barcelona 0 wins, 0 draws, FC Barcelona 2 wins (latest FC Barcelona 4-1 Espanyol Barcelona, Apr 2026)."
+    ]
+   ],
+   "stats": {
+    "code": "SP1",
+    "home_pos": 10,
+    "away_pos": 1,
+    "home_form": "WDDDW",
+    "away_form": "WWWWW",
+    "h2h": [
+     0,
+     0,
+     2
+    ]
+   }
   },
   {
    "id": "id1000003472036372",
