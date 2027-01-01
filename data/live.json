@@ -1,283 +1,7 @@
 {
- "generated_at": "2026-12-31T21:20:13+00:00",
+ "generated_at": "2027-01-01T09:20:15+00:00",
  "model": "sharp-fair-v1",
  "matches": [
-  {
-   "id": "toa_1cb16ad5e5d0dd34d9655220b5be52a7",
-   "sport": "basketball",
-   "league": "USA NBA",
-   "home": "Atlanta Hawks",
-   "away": "Milwaukee Bucks",
-   "kickoff": "2026-12-31T20:10:00+00:00",
-   "odds": {
-    "1xbet": {
-     "away": 4.45,
-     "home": 1.23
-    },
-    "pinnacle": {
-     "away": 4.25,
-     "home": 1.25
-    }
-   },
-   "odds_at": {
-    "1xbet": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00"
-   },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
-   "prediction": {
-    "outcome": "home",
-    "prob": 0.7727,
-    "base_prob": 0.7727,
-    "confidence": "high",
-    "reasons": [
-     "Prediction: Atlanta Hawks to win, 77% chance.",
-     "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 77%; we broadly agree."
-    ],
-    "made_at": "2026-12-31T08:05:07+00:00"
-   },
-   "value_bets": []
-  },
-  {
-   "id": "toa_66abf40b523ff6a4121e1f6b3576635e",
-   "sport": "basketball",
-   "league": "USA NBA",
-   "home": "Cleveland Cavaliers",
-   "away": "Los Angeles Clippers",
-   "kickoff": "2026-12-31T20:10:00+00:00",
-   "odds": {
-    "1xbet": {
-     "away": 5.11,
-     "home": 1.19
-    },
-    "pinnacle": {
-     "away": 5.01,
-     "home": 1.19
-    }
-   },
-   "odds_at": {
-    "1xbet": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00"
-   },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
-   "prediction": {
-    "outcome": "home",
-    "prob": 0.8081,
-    "base_prob": 0.8081,
-    "confidence": "high",
-    "reasons": [
-     "Prediction: Cleveland Cavaliers to win, 81% chance.",
-     "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 81%; we broadly agree."
-    ],
-    "made_at": "2026-12-31T08:05:07+00:00"
-   },
-   "value_bets": []
-  },
-  {
-   "id": "toa_d1a909f847c9085dbe2bc5f154f47fe5",
-   "sport": "basketball",
-   "league": "USA NBA",
-   "home": "Indiana Pacers",
-   "away": "Orlando Magic",
-   "kickoff": "2026-12-31T20:10:00+00:00",
-   "odds": {
-    "1xbet": {
-     "away": 2.21,
-     "home": 1.71
-    },
-    "pinnacle": {
-     "away": 2.27,
-     "home": 1.69
-    }
-   },
-   "odds_at": {
-    "1xbet": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00"
-   },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
-   "prediction": {
-    "outcome": "home",
-    "prob": 0.5732,
-    "base_prob": 0.5732,
-    "confidence": "medium",
-    "reasons": [
-     "Prediction: Indiana Pacers to win, 57% chance.",
-     "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 57%; we broadly agree."
-    ],
-    "made_at": "2026-12-31T08:05:07+00:00"
-   },
-   "value_bets": []
-  },
-  {
-   "id": "toa_ca33b55d99e905c3ed048ef900ce25c4",
-   "sport": "basketball",
-   "league": "USA NBA",
-   "home": "Minnesota Timberwolves",
-   "away": "Denver Nuggets",
-   "kickoff": "2026-12-31T21:10:00+00:00",
-   "odds": {
-    "1xbet": {
-     "away": 1.75,
-     "home": 2.15
-    },
-    "pinnacle": {
-     "away": 1.76,
-     "home": 2.17
-    }
-   },
-   "odds_at": {
-    "1xbet": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00"
-   },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
-   "prediction": {
-    "outcome": "away",
-    "prob": 0.5522,
-    "base_prob": 0.5522,
-    "confidence": "medium",
-    "reasons": [
-     "Prediction: Denver Nuggets to win, 55% chance.",
-     "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 55%; we broadly agree."
-    ],
-    "made_at": "2026-12-31T08:05:07+00:00"
-   },
-   "value_bets": []
-  },
-  {
-   "id": "toa_b7ccf8b2dade04b0ca055b43a1591b9b",
-   "sport": "basketball",
-   "league": "USA NBA",
-   "home": "Sacramento Kings",
-   "away": "Brooklyn Nets",
-   "kickoff": "2026-12-31T23:10:00+00:00",
-   "odds": {
-    "1xbet": {
-     "away": 1.51,
-     "home": 2.66
-    }
-   },
-   "odds_at": {
-    "1xbet": "2026-12-31T08:05:07+00:00"
-   },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
-   "prediction": {
-    "outcome": "away",
-    "prob": 0.6379,
-    "base_prob": 0.6379,
-    "confidence": "high",
-    "reasons": [
-     "Prediction: Brooklyn Nets to win, 64% chance.",
-     "Team news: nothing found that changes the picture."
-    ],
-    "made_at": "2026-12-31T08:05:07+00:00"
-   },
-   "value_bets": []
-  },
-  {
-   "id": "toa_676fea61db81a60da331758e3f6c434b",
-   "sport": "basketball",
-   "league": "USA NBA",
-   "home": "New Orleans Pelicans",
-   "away": "Los Angeles Lakers",
-   "kickoff": "2027-01-01T01:10:00+00:00",
-   "odds": {
-    "1xbet": {
-     "away": 1.16,
-     "home": 5.82
-    },
-    "pinnacle": {
-     "away": 1.15,
-     "home": 5.79
-    }
-   },
-   "odds_at": {
-    "1xbet": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00"
-   },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
-   "prediction": {
-    "outcome": "away",
-    "prob": 0.8331,
-    "base_prob": 0.8343,
-    "confidence": "high",
-    "reasons": [
-     "Prediction: Los Angeles Lakers to win, 83% chance.",
-     "News \u00b7 New Orleans Pelicans: Player returning: Pistons center Duren returns vs. Pelicans after 6-game absence (unconfirmed news) \u2192 New Orleans Pelicans +<1%",
-     "Bookmakers' fair price says 83%; we broadly agree."
-    ],
-    "made_at": "2026-12-31T08:05:07+00:00"
-   },
-   "value_bets": []
-  },
-  {
-   "id": "toa_8d621fd7ab8d2863f8d1423ea8953741",
-   "sport": "basketball",
-   "league": "USA NBA",
-   "home": "Oklahoma City Thunder",
-   "away": "Miami Heat",
-   "kickoff": "2027-01-01T01:10:00+00:00",
-   "odds": {
-    "1xbet": {
-     "away": 2.15,
-     "home": 1.75
-    },
-    "pinnacle": {
-     "away": 2.15,
-     "home": 1.77
-    }
-   },
-   "odds_at": {
-    "1xbet": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00"
-   },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
-   "prediction": {
-    "outcome": "home",
-    "prob": 0.5485,
-    "base_prob": 0.5485,
-    "confidence": "medium",
-    "reasons": [
-     "Prediction: Oklahoma City Thunder to win, 55% chance.",
-     "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 55%; we broadly agree."
-    ],
-    "made_at": "2026-12-31T08:05:07+00:00"
-   },
-   "value_bets": []
-  },
-  {
-   "id": "toa_3d321437ea99e86cb237f71333fad8fc",
-   "sport": "basketball",
-   "league": "USA NBA",
-   "home": "Phoenix Suns",
-   "away": "New York Knicks",
-   "kickoff": "2027-01-01T02:10:00+00:00",
-   "odds": {
-    "1xbet": {
-     "away": 1.8,
-     "home": 2.08
-    }
-   },
-   "odds_at": {
-    "1xbet": "2026-12-31T08:05:07+00:00"
-   },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
-   "prediction": {
-    "outcome": "away",
-    "prob": 0.5361,
-    "base_prob": 0.5361,
-    "confidence": "medium",
-    "reasons": [
-     "Prediction: New York Knicks to win, 54% chance.",
-     "Team news: nothing found that changes the picture."
-    ],
-    "made_at": "2026-12-31T08:05:07+00:00"
-   },
-   "value_bets": []
-  },
   {
    "id": "id1000095576638990",
    "sport": "football",
@@ -287,44 +11,44 @@
    "kickoff": "2027-01-01T12:50:00+00:00",
    "odds": {
     "1xbet": {
-     "away": 2.686,
-     "draw": 3.425,
-     "home": 2.466
+     "away": 2.981,
+     "draw": 3.43,
+     "home": 2.259
     },
     "betway": {
-     "away": 2.7,
+     "away": 3.1,
      "draw": 3.4,
-     "home": 2.4
+     "home": 2.2
     },
     "betwinner": {
-     "away": 2.686,
-     "draw": 3.425,
-     "home": 2.466
+     "away": 2.981,
+     "draw": 3.43,
+     "home": 2.259
     },
     "pinnacle": {
-     "away": 2.69,
-     "draw": 3.45,
-     "home": 2.49
+     "away": 3.17,
+     "draw": 3.54,
+     "home": 2.23
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-31T08:05:07+00:00",
-    "betway": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00"
+    "1xbet": "2027-01-01T08:05:06+00:00",
+    "betway": "2027-01-01T08:05:06+00:00",
+    "betwinner": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "home",
-    "prob": 0.3777,
-    "base_prob": 0.3777,
+    "prob": 0.4286,
+    "base_prob": 0.4286,
     "confidence": "low",
     "reasons": [
-     "Prediction: Abha Club to win, 38% chance.",
+     "Prediction: Abha Club to win, 43% chance.",
      "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 38%; we broadly agree."
+     "Bookmakers' fair price says 43%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": []
   },
@@ -337,44 +61,44 @@
    "kickoff": "2027-01-01T14:00:00+00:00",
    "odds": {
     "1xbet": {
-     "away": 2.019,
-     "draw": 3.725,
-     "home": 3.27
+     "away": 2.113,
+     "draw": 3.575,
+     "home": 3.155
     },
     "betway": {
-     "away": 2.05,
-     "draw": 3.8,
-     "home": 3.1
+     "away": 2.2,
+     "draw": 3.6,
+     "home": 2.9
     },
     "betwinner": {
-     "away": 2.019,
-     "draw": 3.725,
-     "home": 3.27
+     "away": 2.113,
+     "draw": 3.575,
+     "home": 3.155
     },
     "pinnacle": {
-     "away": 2.07,
-     "draw": 3.81,
-     "home": 3.15
+     "away": 2.25,
+     "draw": 3.73,
+     "home": 2.99
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-31T08:05:07+00:00",
-    "betway": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00"
+    "1xbet": "2027-01-01T08:05:06+00:00",
+    "betway": "2027-01-01T08:05:06+00:00",
+    "betwinner": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "away",
-    "prob": 0.4545,
-    "base_prob": 0.4545,
-    "confidence": "medium",
+    "prob": 0.4245,
+    "base_prob": 0.4245,
+    "confidence": "low",
     "reasons": [
-     "Prediction: Al Ahli Saudi FC to win, 45% chance.",
+     "Prediction: Al Ahli Saudi FC to win, 42% chance.",
      "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 45%; we broadly agree."
+     "Bookmakers' fair price says 42%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": []
   },
@@ -387,44 +111,44 @@
    "kickoff": "2027-01-01T16:30:00+00:00",
    "odds": {
     "1xbet": {
-     "away": 1.908,
-     "draw": 3.685,
-     "home": 3.645
+     "away": 1.883,
+     "draw": 3.795,
+     "home": 3.635
     },
     "betway": {
-     "away": 1.909,
-     "draw": 3.6,
-     "home": 3.6
+     "away": 1.875,
+     "draw": 3.8,
+     "home": 3.5
     },
     "betwinner": {
-     "away": 1.908,
-     "draw": 3.685,
-     "home": 3.645
+     "away": 1.883,
+     "draw": 3.795,
+     "home": 3.635
     },
     "pinnacle": {
-     "away": 1.909,
-     "draw": 3.66,
-     "home": 3.73
+     "away": 1.917,
+     "draw": 3.91,
+     "home": 3.69
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-31T08:05:07+00:00",
-    "betway": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00"
+    "1xbet": "2027-01-01T08:05:06+00:00",
+    "betway": "2027-01-01T08:05:06+00:00",
+    "betwinner": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "away",
-    "prob": 0.4918,
-    "base_prob": 0.4918,
+    "prob": 0.4976,
+    "base_prob": 0.4976,
     "confidence": "medium",
     "reasons": [
-     "Prediction: Al Hilal SFC to win, 49% chance.",
+     "Prediction: Al Hilal SFC to win, 50% chance.",
      "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 49%; we broadly agree."
+     "Bookmakers' fair price says 50%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": []
   },
@@ -437,44 +161,44 @@
    "kickoff": "2027-01-01T20:00:00+00:00",
    "odds": {
     "1xbet": {
-     "away": 4.825,
-     "draw": 3.78,
-     "home": 1.839
+     "away": 4.725,
+     "draw": 3.605,
+     "home": 1.9
     },
     "betway": {
-     "away": 4.333,
+     "away": 4.5,
      "draw": 3.5,
      "home": 1.8
     },
     "betwinner": {
-     "away": 4.64,
-     "draw": 3.64,
-     "home": 1.775
+     "away": 4.54,
+     "draw": 3.46,
+     "home": 1.83
     },
     "pinnacle": {
-     "away": 4.71,
-     "draw": 3.62,
-     "home": 1.84
+     "away": 4.7,
+     "draw": 3.56,
+     "home": 1.854
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-31T08:05:07+00:00",
-    "betway": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00"
+    "1xbet": "2027-01-01T08:05:06+00:00",
+    "betway": "2027-01-01T08:05:06+00:00",
+    "betwinner": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "home",
-    "prob": 0.5266,
-    "base_prob": 0.5266,
+    "prob": 0.5221,
+    "base_prob": 0.5221,
     "confidence": "medium",
     "reasons": [
-     "Prediction: Leeds United to win, 53% chance.",
+     "Prediction: Leeds United to win, 52% chance.",
      "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 53%; we broadly agree."
+     "Bookmakers' fair price says 52%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": [],
    "insights": [
@@ -484,11 +208,11 @@
     ],
     [
      "Table",
-     "Leeds United 6th (27 pts from 17), Everton FC 14th (18 pts from 17)."
+     "Leeds United 5th (30 pts from 18), Everton FC 14th (19 pts from 18)."
     ],
     [
      "Recent form",
-     "last 5: Leeds United LWDWL (7 pts), Everton FC LDLLL (1 pts)."
+     "last 5: Leeds United WDWLW (10 pts), Everton FC DLLLD (2 pts)."
     ],
     [
      "Home / away",
@@ -496,11 +220,11 @@
     ],
     [
      "Goals per game",
-     "Leeds United 1.3 scored, 0.8 conceded; Everton FC 1.1 scored, 1.5 conceded."
+     "Leeds United 1.5 scored, 0.8 conceded; Everton FC 1.0 scored, 1.4 conceded."
     ],
     [
      "Chances (xG)",
-     "Leeds United create 1.5 and allow 1.1 a game; Everton FC create 1.3 and allow 1.6."
+     "Leeds United create 1.6 and allow 1.1 a game; Everton FC create 1.3 and allow 1.6."
     ],
     [
      "Head to head",
@@ -509,16 +233,208 @@
    ],
    "stats": {
     "code": "E0",
-    "home_pos": 6,
+    "home_pos": 5,
     "away_pos": 14,
-    "home_form": "LWDWL",
-    "away_form": "LDLLL",
+    "home_form": "WDWLW",
+    "away_form": "DLLLD",
     "h2h": [
      1,
      1,
      0
     ]
    }
+  },
+  {
+   "id": "toa_6aaf2faa33b42f9639075b084d480ddb",
+   "sport": "basketball",
+   "league": "USA NBA",
+   "home": "Washington Wizards",
+   "away": "San Antonio Spurs",
+   "kickoff": "2027-01-01T22:10:00+00:00",
+   "odds": {
+    "1xbet": {
+     "away": 1.14,
+     "home": 6.27
+    }
+   },
+   "odds_at": {
+    "1xbet": "2027-01-01T08:05:06+00:00"
+   },
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
+   "prediction": {
+    "outcome": "away",
+    "prob": 0.8462,
+    "base_prob": 0.8462,
+    "confidence": "high",
+    "reasons": [
+     "Prediction: San Antonio Spurs to win, 85% chance.",
+     "Team news: nothing found that changes the picture."
+    ],
+    "made_at": "2027-01-01T08:05:06+00:00"
+   },
+   "value_bets": []
+  },
+  {
+   "id": "toa_fd7f1e2627194d4c3aac56e52b2313f2",
+   "sport": "basketball",
+   "league": "USA NBA",
+   "home": "Detroit Pistons",
+   "away": "Orlando Magic",
+   "kickoff": "2027-01-02T00:40:00+00:00",
+   "odds": {
+    "1xbet": {
+     "away": 3.17,
+     "home": 1.39
+    }
+   },
+   "odds_at": {
+    "1xbet": "2027-01-01T08:05:06+00:00"
+   },
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
+   "prediction": {
+    "outcome": "home",
+    "prob": 0.6952,
+    "base_prob": 0.6952,
+    "confidence": "high",
+    "reasons": [
+     "Prediction: Detroit Pistons to win, 70% chance.",
+     "Team news: nothing found that changes the picture."
+    ],
+    "made_at": "2027-01-01T08:05:06+00:00"
+   },
+   "value_bets": []
+  },
+  {
+   "id": "toa_4bf3ad85e25b0ca7e0a5a6931312fc6c",
+   "sport": "basketball",
+   "league": "USA NBA",
+   "home": "Toronto Raptors",
+   "away": "Los Angeles Clippers",
+   "kickoff": "2027-01-02T00:40:00+00:00",
+   "odds": {
+    "1xbet": {
+     "away": 3.65,
+     "home": 1.31
+    }
+   },
+   "odds_at": {
+    "1xbet": "2027-01-01T08:05:06+00:00"
+   },
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
+   "prediction": {
+    "outcome": "home",
+    "prob": 0.7359,
+    "base_prob": 0.7359,
+    "confidence": "high",
+    "reasons": [
+     "Prediction: Toronto Raptors to win, 74% chance.",
+     "Team news: nothing found that changes the picture."
+    ],
+    "made_at": "2027-01-01T08:05:06+00:00"
+   },
+   "value_bets": []
+  },
+  {
+   "id": "toa_8e77ce35933c6111ecd32e5cfd7bf93f",
+   "sport": "basketball",
+   "league": "USA NBA",
+   "home": "Milwaukee Bucks",
+   "away": "Philadelphia 76ers",
+   "kickoff": "2027-01-02T01:10:00+00:00",
+   "odds": {
+    "1xbet": {
+     "away": 1.19,
+     "home": 5.09
+    }
+   },
+   "odds_at": {
+    "1xbet": "2027-01-01T08:05:06+00:00"
+   },
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
+   "prediction": {
+    "outcome": "away",
+    "prob": 0.8105,
+    "base_prob": 0.8105,
+    "confidence": "high",
+    "reasons": [
+     "Prediction: Philadelphia 76ers to win, 81% chance.",
+     "Team news: nothing found that changes the picture."
+    ],
+    "made_at": "2027-01-01T08:05:06+00:00"
+   },
+   "value_bets": []
+  },
+  {
+   "id": "toa_73848306120bddb1683f27c1ce84357a",
+   "sport": "basketball",
+   "league": "USA NBA",
+   "home": "Houston Rockets",
+   "away": "Dallas Mavericks",
+   "kickoff": "2027-01-02T01:40:00+00:00",
+   "odds": {
+    "1xbet": {
+     "away": 6.93,
+     "home": 1.12
+    },
+    "pinnacle": {
+     "away": 6.87,
+     "home": 1.12
+    }
+   },
+   "odds_at": {
+    "1xbet": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00"
+   },
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
+   "prediction": {
+    "outcome": "home",
+    "prob": 0.8598,
+    "base_prob": 0.8598,
+    "confidence": "high",
+    "reasons": [
+     "Prediction: Houston Rockets to win, 86% chance.",
+     "Team news: nothing found that changes the picture.",
+     "Bookmakers' fair price says 86%; we broadly agree."
+    ],
+    "made_at": "2027-01-01T08:05:06+00:00"
+   },
+   "value_bets": []
+  },
+  {
+   "id": "toa_1ab2241c43e97bc22420e000a1521e9e",
+   "sport": "basketball",
+   "league": "USA NBA",
+   "home": "Utah Jazz",
+   "away": "Boston Celtics",
+   "kickoff": "2027-01-02T02:40:00+00:00",
+   "odds": {
+    "1xbet": {
+     "away": 1.31,
+     "home": 3.63
+    },
+    "pinnacle": {
+     "away": 1.3,
+     "home": 3.75
+    }
+   },
+   "odds_at": {
+    "1xbet": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00"
+   },
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
+   "prediction": {
+    "outcome": "away",
+    "prob": 0.7426,
+    "base_prob": 0.7426,
+    "confidence": "high",
+    "reasons": [
+     "Prediction: Boston Celtics to win, 74% chance.",
+     "Team news: nothing found that changes the picture.",
+     "Bookmakers' fair price says 74%; we broadly agree."
+    ],
+    "made_at": "2027-01-01T08:05:06+00:00"
+   },
+   "value_bets": []
   },
   {
    "id": "id1000002371945510",
@@ -534,9 +450,9 @@
      "home": 2.853
     },
     "pinnacle": {
-     "away": 2.97,
-     "draw": 3.0,
-     "home": 2.78
+     "away": 2.96,
+     "draw": 3.05,
+     "home": 2.75
     },
     "betway": {
      "away": 2.875,
@@ -551,22 +467,22 @@
    },
    "odds_at": {
     "1xbet": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00",
     "betway": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00"
+    "betwinner": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "home",
-    "prob": 0.3493,
-    "base_prob": 0.3493,
+    "prob": 0.3533,
+    "base_prob": 0.3533,
     "confidence": "low",
     "reasons": [
      "Prediction: Cagliari Calcio to win, 35% chance.",
      "Team news: nothing found that changes the picture.",
      "Bookmakers' fair price says 35%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": [],
    "insights": [
@@ -626,7 +542,7 @@
      "home": 1.815
     },
     "betway": {
-     "away": 3.75,
+     "away": 3.8,
      "draw": 4.0,
      "home": 1.8
     },
@@ -636,46 +552,44 @@
      "home": 1.75
     },
     "pinnacle": {
-     "away": 4.03,
-     "draw": 4.27,
-     "home": 1.819
+     "away": 4.09,
+     "draw": 4.13,
+     "home": 1.833
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-31T08:05:07+00:00",
-    "betway": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00"
+    "1xbet": "2027-01-01T08:05:06+00:00",
+    "betway": "2027-01-01T08:05:06+00:00",
+    "betwinner": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "home",
-    "prob": 0.5377,
-    "base_prob": 0.5327,
+    "prob": 0.5318,
+    "base_prob": 0.5285,
     "confidence": "medium",
     "reasons": [
-     "Prediction: Brighton & Hove Albion to win, 54% chance.",
+     "Prediction: Brighton & Hove Albion to win, 53% chance.",
      "News \u00b7 Manchester United: Rotation or fatigue: Man Utd beat Sunderland to earn consecutive wins (unconfirmed news) \u2192 Manchester United -<1%",
      "News \u00b7 Manchester United: Rotation or fatigue: 'I'm so happy' - Pochettino praises Man Utd after Sunderland win (unconfirmed news) \u2192 Manchester United -<1%",
-     "News \u00b7 Manchester United: Rotation or fatigue: Pochettino: Man United still need signings despite easing relegation fears (unconfirmed news) \u2192 Manchester United -<1%",
-     "Before team news 53% \u2192 after 54%.",
      "Bookmakers' fair price says 53%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": [],
    "insights": [
     [
      "Why the price",
-     "Brighton & Hove Albion have a better league record, a stronger home record, better recent form, better underlying numbers (xG), plus home advantage \u2014 that is why they are favourites."
+     "Brighton & Hove Albion have a better league record, a stronger home record, better underlying numbers (xG), plus home advantage \u2014 that is why they are favourites."
     ],
     [
      "Table",
-     "Brighton & Hove Albion 3rd (33 pts from 17), Manchester United 17th (14 pts from 17)."
+     "Brighton & Hove Albion 3rd (34 pts from 18), Manchester United 15th (17 pts from 18)."
     ],
     [
      "Recent form",
-     "last 5: Brighton & Hove Albion DDWWW (11 pts), Manchester United LWLLW (6 pts)."
+     "last 5: Brighton & Hove Albion DWWWD (11 pts), Manchester United WLLWW (9 pts)."
     ],
     [
      "Home / away",
@@ -683,11 +597,11 @@
     ],
     [
      "Goals per game",
-     "Brighton & Hove Albion 2.1 scored, 0.6 conceded; Manchester United 1.4 scored, 2.1 conceded."
+     "Brighton & Hove Albion 2.1 scored, 0.7 conceded; Manchester United 1.4 scored, 1.9 conceded."
     ],
     [
      "Chances (xG)",
-     "Brighton & Hove Albion create 2.0 and allow 1.3 a game; Manchester United create 1.8 and allow 1.9."
+     "Brighton & Hove Albion create 2.0 and allow 1.3 a game; Manchester United create 1.8 and allow 1.8."
     ],
     [
      "Head to head",
@@ -697,9 +611,9 @@
    "stats": {
     "code": "E0",
     "home_pos": 3,
-    "away_pos": 17,
-    "home_form": "DDWWW",
-    "away_form": "LWLLW",
+    "away_pos": 15,
+    "home_form": "DWWWD",
+    "away_form": "WLLWW",
     "h2h": [
      0,
      0,
@@ -732,28 +646,28 @@
     },
     "pinnacle": {
      "away": 1.699,
-     "draw": 4.11,
-     "home": 4.97
+     "draw": 4.1,
+     "home": 4.99
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-31T08:05:07+00:00",
-    "betway": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00"
+    "1xbet": "2027-01-01T08:05:06+00:00",
+    "betway": "2027-01-01T08:05:06+00:00",
+    "betwinner": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "away",
-    "prob": 0.5697,
-    "base_prob": 0.5697,
+    "prob": 0.5698,
+    "base_prob": 0.5698,
     "confidence": "medium",
     "reasons": [
      "Prediction: Atletico Madrid to win, 57% chance.",
      "Team news: nothing found that changes the picture.",
      "Bookmakers' fair price says 57%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": [],
    "insights": [
@@ -824,11 +738,11 @@
     }
    },
    "odds_at": {
-    "betway": "2026-12-31T08:05:07+00:00",
+    "betway": "2027-01-01T08:05:06+00:00",
     "1xbet": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00"
+    "pinnacle": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "home",
     "prob": 0.4764,
@@ -839,7 +753,7 @@
      "Team news: nothing found that changes the picture.",
      "Bookmakers' fair price says 48%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": []
   },
@@ -857,14 +771,14 @@
      "home": 3.58
     },
     "betway": {
-     "away": 1.95,
+     "away": 1.909,
      "draw": 3.8,
-     "home": 3.3
+     "home": 3.4
     },
     "pinnacle": {
-     "away": 2.03,
-     "draw": 3.96,
-     "home": 3.5
+     "away": 1.97,
+     "draw": 4.02,
+     "home": 3.63
     },
     "betwinner": {
      "away": 1.995,
@@ -873,23 +787,23 @@
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-31T08:05:07+00:00",
-    "betway": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00"
+    "1xbet": "2027-01-01T08:05:06+00:00",
+    "betway": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00",
+    "betwinner": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "away",
-    "prob": 0.4779,
-    "base_prob": 0.4779,
+    "prob": 0.4919,
+    "base_prob": 0.4919,
     "confidence": "medium",
     "reasons": [
-     "Prediction: Lazio Rome to win, 48% chance.",
+     "Prediction: Lazio Rome to win, 49% chance.",
      "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 48%; we broadly agree."
+     "Bookmakers' fair price says 49%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": [
     {
@@ -958,14 +872,14 @@
      "home": 2.371
     },
     "betway": {
-     "away": 3.2,
+     "away": 3.25,
      "draw": 3.2,
      "home": 2.25
     },
     "pinnacle": {
-     "away": 3.41,
-     "draw": 3.28,
-     "home": 2.31
+     "away": 3.4,
+     "draw": 3.26,
+     "home": 2.33
     },
     "betwinner": {
      "away": 3.24,
@@ -975,22 +889,22 @@
    },
    "odds_at": {
     "1xbet": "2026-12-31T08:05:07+00:00",
-    "betway": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00"
+    "betway": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00",
+    "betwinner": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "home",
-    "prob": 0.4199,
-    "base_prob": 0.4199,
+    "prob": 0.4167,
+    "base_prob": 0.4167,
     "confidence": "low",
     "reasons": [
      "Prediction: Torino FC to win, 42% chance.",
      "Team news: nothing found that changes the picture.",
      "Bookmakers' fair price says 42%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": [],
    "insights": [
@@ -1043,7 +957,7 @@
     "betway": {
      "away": 1.95,
      "draw": 3.8,
-     "home": 3.25
+     "home": 3.3
     },
     "1xbet": {
      "away": 2.008,
@@ -1057,11 +971,11 @@
     }
    },
    "odds_at": {
-    "betway": "2026-12-31T08:05:07+00:00",
+    "betway": "2027-01-01T08:05:06+00:00",
     "1xbet": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00"
+    "pinnacle": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "away",
     "prob": 0.4742,
@@ -1072,7 +986,7 @@
      "Team news: nothing found that changes the picture.",
      "Bookmakers' fair price says 47%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": []
   },
@@ -1090,9 +1004,9 @@
      "home": 1.185
     },
     "pinnacle": {
-     "away": 14.87,
-     "draw": 8.11,
-     "home": 1.178
+     "away": 15.21,
+     "draw": 7.97,
+     "home": 1.179
     },
     "betway": {
      "away": 13.0,
@@ -1106,23 +1020,23 @@
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00",
-    "betway": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00"
+    "1xbet": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00",
+    "betway": "2027-01-01T08:05:06+00:00",
+    "betwinner": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "home",
-    "prob": 0.8167,
-    "base_prob": 0.8167,
+    "prob": 0.816,
+    "base_prob": 0.816,
     "confidence": "high",
     "reasons": [
      "Prediction: Arsenal FC to win, 82% chance.",
      "Team news: nothing found that changes the picture.",
      "Bookmakers' fair price says 82%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": [],
    "insights": [
@@ -1132,11 +1046,11 @@
     ],
     [
      "Table",
-     "Arsenal FC 1st (38 pts from 17), Ipswich Town 20th (13 pts from 17)."
+     "Arsenal FC 1st (41 pts from 18), Ipswich Town 20th (13 pts from 18)."
     ],
     [
      "Recent form",
-     "last 5: Arsenal FC DDWWD (9 pts), Ipswich Town LLLLD (1 pts)."
+     "last 5: Arsenal FC DWWDW (11 pts), Ipswich Town LLLDL (1 pts)."
     ],
     [
      "Home / away",
@@ -1144,19 +1058,19 @@
     ],
     [
      "Goals per game",
-     "Arsenal FC 1.7 scored, 0.9 conceded; Ipswich Town 1.1 scored, 2.1 conceded."
+     "Arsenal FC 1.7 scored, 0.9 conceded; Ipswich Town 1.0 scored, 2.2 conceded."
     ],
     [
      "Chances (xG)",
-     "Arsenal FC create 1.7 and allow 1.1 a game; Ipswich Town create 1.1 and allow 1.9."
+     "Arsenal FC create 1.8 and allow 1.1 a game; Ipswich Town create 1.1 and allow 1.9."
     ]
    ],
    "stats": {
     "code": "E0",
     "home_pos": 1,
     "away_pos": 20,
-    "home_form": "DDWWD",
-    "away_form": "LLLLD",
+    "home_form": "DWWDW",
+    "away_form": "LLLDL",
     "h2h": [
      0,
      0,
@@ -1173,44 +1087,44 @@
    "kickoff": "2027-01-02T15:00:00+00:00",
    "odds": {
     "1xbet": {
-     "away": 5.08,
-     "draw": 4.365,
-     "home": 1.696
+     "away": 5.49,
+     "draw": 4.45,
+     "home": 1.643
     },
     "pinnacle": {
-     "away": 5.11,
-     "draw": 4.45,
-     "home": 1.628
+     "away": 5.29,
+     "draw": 4.37,
+     "home": 1.621
     },
     "betway": {
-     "away": 4.75,
+     "away": 5.0,
      "draw": 4.333,
      "home": 1.571
     },
     "betwinner": {
-     "away": 4.9,
-     "draw": 4.2,
-     "home": 1.635
+     "away": 5.25,
+     "draw": 4.28,
+     "home": 1.584
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00",
-    "betway": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00"
+    "1xbet": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00",
+    "betway": "2027-01-01T08:05:06+00:00",
+    "betwinner": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "home",
-    "prob": 0.5937,
-    "base_prob": 0.5937,
+    "prob": 0.5962,
+    "base_prob": 0.5962,
     "confidence": "medium",
     "reasons": [
-     "Prediction: Brentford FC to win, 59% chance.",
+     "Prediction: Brentford FC to win, 60% chance.",
      "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 59%; we broadly agree."
+     "Bookmakers' fair price says 60%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": [],
    "insights": [
@@ -1220,11 +1134,11 @@
     ],
     [
      "Table",
-     "Brentford FC 7th (26 pts from 17), Crystal Palace 19th (13 pts from 17)."
+     "Brentford FC 6th (29 pts from 18), Crystal Palace 19th (13 pts from 18)."
     ],
     [
      "Recent form",
-     "last 5: Brentford FC DDWLD (6 pts), Crystal Palace LDWDD (6 pts)."
+     "last 5: Brentford FC DWLDW (8 pts), Crystal Palace DWDDL (6 pts)."
     ],
     [
      "Home / away",
@@ -1232,11 +1146,11 @@
     ],
     [
      "Goals per game",
-     "Brentford FC 1.7 scored, 1.0 conceded; Crystal Palace 1.4 scored, 2.3 conceded."
+     "Brentford FC 1.8 scored, 1.0 conceded; Crystal Palace 1.3 scored, 2.3 conceded."
     ],
     [
      "Chances (xG)",
-     "Brentford FC create 1.6 and allow 1.6 a game; Crystal Palace create 1.3 and allow 2.0."
+     "Brentford FC create 1.7 and allow 1.6 a game; Crystal Palace create 1.2 and allow 2.1."
     ],
     [
      "Head to head",
@@ -1245,10 +1159,10 @@
    ],
    "stats": {
     "code": "E0",
-    "home_pos": 7,
+    "home_pos": 6,
     "away_pos": 19,
-    "home_form": "DDWLD",
-    "away_form": "LDWDD",
+    "home_form": "DWLDW",
+    "away_form": "DWDDL",
     "h2h": [
      0,
      1,
@@ -1270,13 +1184,13 @@
      "home": 1.275
     },
     "pinnacle": {
-     "away": 10.54,
-     "draw": 7.01,
-     "home": 1.245
+     "away": 10.72,
+     "draw": 6.81,
+     "home": 1.248
     },
     "betway": {
      "away": 9.0,
-     "draw": 6.5,
+     "draw": 7.0,
      "home": 1.222
     },
     "betwinner": {
@@ -1286,23 +1200,23 @@
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00",
-    "betway": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00"
+    "1xbet": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00",
+    "betway": "2027-01-01T08:05:06+00:00",
+    "betwinner": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "home",
-    "prob": 0.7718,
-    "base_prob": 0.7718,
+    "prob": 0.7694,
+    "base_prob": 0.7694,
     "confidence": "high",
     "reasons": [
      "Prediction: Liverpool FC to win, 77% chance.",
      "Team news: nothing found that changes the picture.",
      "Bookmakers' fair price says 77%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": [],
    "insights": [
@@ -1312,11 +1226,11 @@
     ],
     [
      "Table",
-     "Liverpool FC 4th (30 pts from 17), Coventry City 16th (16 pts from 17)."
+     "Liverpool FC 4th (33 pts from 18), Coventry City 17th (16 pts from 18)."
     ],
     [
      "Recent form",
-     "last 5: Liverpool FC WLDWD (8 pts), Coventry City WLLDL (4 pts)."
+     "last 5: Liverpool FC LDWDW (8 pts), Coventry City LLDLL (1 pts)."
     ],
     [
      "Home / away",
@@ -1324,19 +1238,19 @@
     ],
     [
      "Goals per game",
-     "Liverpool FC 1.4 scored, 1.0 conceded; Coventry City 1.1 scored, 2.2 conceded."
+     "Liverpool FC 1.6 scored, 1.1 conceded; Coventry City 1.1 scored, 2.2 conceded."
     ],
     [
      "Chances (xG)",
-     "Liverpool FC create 1.9 and allow 1.3 a game; Coventry City create 1.1 and allow 1.8."
+     "Liverpool FC create 2.0 and allow 1.3 a game; Coventry City create 1.1 and allow 1.8."
     ]
    ],
    "stats": {
     "code": "E0",
     "home_pos": 4,
-    "away_pos": 16,
-    "home_form": "WLDWD",
-    "away_form": "WLLDL",
+    "away_pos": 17,
+    "home_form": "LDWDW",
+    "away_form": "LLDLL",
     "h2h": [
      0,
      0,
@@ -1358,14 +1272,14 @@
      "home": 1.94
     },
     "pinnacle": {
-     "away": 4.35,
-     "draw": 3.66,
-     "home": 1.892
+     "away": 4.39,
+     "draw": 3.54,
+     "home": 1.917
     },
     "betway": {
      "away": 4.0,
-     "draw": 3.6,
-     "home": 1.85
+     "draw": 3.5,
+     "home": 1.875
     },
     "betwinner": {
      "away": 4.14,
@@ -1375,22 +1289,22 @@
    },
    "odds_at": {
     "1xbet": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00",
-    "betway": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00"
+    "pinnacle": "2027-01-01T08:05:06+00:00",
+    "betway": "2027-01-01T08:05:06+00:00",
+    "betwinner": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "home",
-    "prob": 0.5123,
-    "base_prob": 0.5123,
+    "prob": 0.5055,
+    "base_prob": 0.5055,
     "confidence": "medium",
     "reasons": [
      "Prediction: Nottingham Forest to win, 51% chance.",
      "Team news: nothing found that changes the picture.",
      "Bookmakers' fair price says 51%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": [
     {
@@ -1409,11 +1323,11 @@
     ],
     [
      "Table",
-     "Nottingham Forest 13th (18 pts from 17), Fulham FC 18th (13 pts from 17)."
+     "Nottingham Forest 13th (19 pts from 18), Fulham FC 18th (13 pts from 18)."
     ],
     [
      "Recent form",
-     "last 5: Nottingham Forest DDDWL (6 pts), Fulham FC DDLLL (2 pts)."
+     "last 5: Nottingham Forest DDWLD (6 pts), Fulham FC DLLLL (1 pts)."
     ],
     [
      "Home / away",
@@ -1421,11 +1335,11 @@
     ],
     [
      "Goals per game",
-     "Nottingham Forest 1.0 scored, 1.4 conceded; Fulham FC 0.9 scored, 1.6 conceded."
+     "Nottingham Forest 1.1 scored, 1.4 conceded; Fulham FC 0.9 scored, 1.6 conceded."
     ],
     [
      "Chances (xG)",
-     "Nottingham Forest create 1.6 and allow 1.3 a game; Fulham FC create 1.3 and allow 1.7."
+     "Nottingham Forest create 1.7 and allow 1.3 a game; Fulham FC create 1.3 and allow 1.8."
     ],
     [
      "Head to head",
@@ -1436,8 +1350,8 @@
     "code": "E0",
     "home_pos": 13,
     "away_pos": 18,
-    "home_form": "DDDWL",
-    "away_form": "DDLLL",
+    "home_form": "DDWLD",
+    "away_form": "DLLLL",
     "h2h": [
      0,
      1,
@@ -1464,9 +1378,9 @@
      "home": 2.0
     },
     "pinnacle": {
-     "away": 4.11,
-     "draw": 3.4,
-     "home": 2.02
+     "away": 4.16,
+     "draw": 3.31,
+     "home": 2.04
     },
     "betwinner": {
      "away": 3.94,
@@ -1475,25 +1389,34 @@
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-31T08:05:07+00:00",
-    "betway": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00"
+    "1xbet": "2027-01-01T08:05:06+00:00",
+    "betway": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00",
+    "betwinner": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "home",
-    "prob": 0.4795,
-    "base_prob": 0.4795,
+    "prob": 0.4747,
+    "base_prob": 0.4747,
     "confidence": "medium",
     "reasons": [
-     "Prediction: Sunderland AFC to win, 48% chance.",
+     "Prediction: Sunderland AFC to win, 47% chance.",
      "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 48%; we broadly agree."
+     "Bookmakers' fair price says 47%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
-   "value_bets": [],
+   "value_bets": [
+    {
+     "outcome": "draw",
+     "book": "1xbet",
+     "price": 3.515,
+     "fair": 0.2925,
+     "edge": 0.0283,
+     "at": "2027-01-01T08:05:06+00:00"
+    }
+   ],
    "insights": [
     [
      "Why the price",
@@ -1501,11 +1424,11 @@
     ],
     [
      "Table",
-     "Sunderland AFC 15th (17 pts from 17), Hull City 9th (25 pts from 17)."
+     "Sunderland AFC 16th (17 pts from 18), Hull City 11th (25 pts from 18)."
     ],
     [
      "Recent form",
-     "last 5: Sunderland AFC LWDDW (8 pts), Hull City DWWLD (8 pts)."
+     "last 5: Sunderland AFC WDDWL (8 pts), Hull City WWLDL (7 pts)."
     ],
     [
      "Home / away",
@@ -1513,19 +1436,19 @@
     ],
     [
      "Goals per game",
-     "Sunderland AFC 0.9 scored, 1.5 conceded; Hull City 1.4 scored, 1.0 conceded."
+     "Sunderland AFC 0.9 scored, 1.5 conceded; Hull City 1.3 scored, 1.2 conceded."
     ],
     [
      "Chances (xG)",
-     "Sunderland AFC create 1.3 and allow 1.6 a game; Hull City create 1.1 and allow 1.6."
+     "Sunderland AFC create 1.3 and allow 1.6 a game; Hull City create 1.0 and allow 1.6."
     ]
    ],
    "stats": {
     "code": "E0",
-    "home_pos": 15,
-    "away_pos": 9,
-    "home_form": "LWDDW",
-    "away_form": "DWWLD",
+    "home_pos": 16,
+    "away_pos": 11,
+    "home_form": "WDDWL",
+    "away_form": "WWLDL",
     "h2h": [
      0,
      0,
@@ -1542,44 +1465,44 @@
    "kickoff": "2027-01-02T15:15:00+00:00",
    "odds": {
     "1xbet": {
-     "away": 2.908,
-     "draw": 3.43,
-     "home": 2.631
+     "away": 2.803,
+     "draw": 3.385,
+     "home": 2.752
     },
     "betway": {
-     "away": 2.7,
-     "draw": 3.25,
-     "home": 2.5
+     "away": 2.75,
+     "draw": 3.2,
+     "home": 2.625
     },
     "pinnacle": {
-     "away": 2.78,
-     "draw": 3.34,
-     "home": 2.69
+     "away": 2.81,
+     "draw": 3.28,
+     "home": 2.7
     },
     "betwinner": {
-     "away": 2.805,
-     "draw": 3.3,
-     "home": 2.54
+     "away": 2.704,
+     "draw": 3.26,
+     "home": 2.656
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-31T08:05:07+00:00",
-    "betway": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00"
+    "1xbet": "2027-01-01T08:05:06+00:00",
+    "betway": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00",
+    "betwinner": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "home",
-    "prob": 0.3606,
-    "base_prob": 0.3606,
+    "prob": 0.3592,
+    "base_prob": 0.3592,
     "confidence": "low",
     "reasons": [
      "Prediction: Levante UD to win, 36% chance.",
      "Team news: nothing found that changes the picture.",
      "Bookmakers' fair price says 36%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": [],
    "insights": [
@@ -1639,14 +1562,14 @@
      "home": 2.827
     },
     "betway": {
-     "away": 2.5,
+     "away": 2.4,
      "draw": 3.6,
-     "home": 2.5
+     "home": 2.7
     },
     "pinnacle": {
-     "away": 2.61,
-     "draw": 3.66,
-     "home": 2.67
+     "away": 2.5,
+     "draw": 3.67,
+     "home": 2.8
     },
     "betwinner": {
      "away": 2.56,
@@ -1656,22 +1579,22 @@
    },
    "odds_at": {
     "1xbet": "2026-12-31T08:05:07+00:00",
-    "betway": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00"
+    "betway": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00",
+    "betwinner": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "away",
-    "prob": 0.3717,
-    "base_prob": 0.3717,
+    "prob": 0.3885,
+    "base_prob": 0.3885,
     "confidence": "low",
     "reasons": [
-     "Prediction: Olympique Marseille to win, 37% chance.",
+     "Prediction: Olympique Marseille to win, 39% chance.",
      "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 37%; we broadly agree."
+     "Bookmakers' fair price says 39%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": [
     {
@@ -1735,38 +1658,44 @@
    "kickoff": "2027-01-02T16:30:00+00:00",
    "odds": {
     "betway": {
-     "away": 7.0,
+     "away": 7.5,
      "draw": 6.5,
-     "home": 1.25
+     "home": 1.286
     },
     "1xbet": {
-     "away": 9.45,
-     "draw": 6.92,
-     "home": 1.22
+     "away": 9.15,
+     "draw": 6.74,
+     "home": 1.231
     },
     "pinnacle": {
-     "away": 7.4,
+     "away": 7.32,
      "draw": 6.54,
-     "home": 1.264
+     "home": 1.266
+    },
+    "betwinner": {
+     "away": 9.15,
+     "draw": 6.74,
+     "home": 1.231
     }
    },
    "odds_at": {
-    "betway": "2026-12-31T08:05:07+00:00",
-    "1xbet": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00"
+    "betway": "2027-01-01T08:05:06+00:00",
+    "1xbet": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00",
+    "betwinner": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "home",
-    "prob": 0.7331,
-    "base_prob": 0.7331,
+    "prob": 0.7318,
+    "base_prob": 0.7318,
     "confidence": "high",
     "reasons": [
      "Prediction: Al Qadsiah to win, 73% chance.",
      "Team news: nothing found that changes the picture.",
      "Bookmakers' fair price says 73%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": []
   },
@@ -1779,44 +1708,44 @@
    "kickoff": "2027-01-02T17:00:00+00:00",
    "odds": {
     "1xbet": {
-     "away": 6.38,
-     "draw": 5.56,
-     "home": 1.473
+     "away": 6.18,
+     "draw": 5.51,
+     "home": 1.488
     },
     "betway": {
-     "away": 5.25,
-     "draw": 5.5,
-     "home": 1.45
+     "away": 5.0,
+     "draw": 5.25,
+     "home": 1.475
     },
     "pinnacle": {
-     "away": 5.77,
-     "draw": 5.64,
-     "home": 1.46
+     "away": 5.48,
+     "draw": 5.51,
+     "home": 1.49
     },
     "betwinner": {
-     "away": 6.15,
-     "draw": 5.35,
-     "home": 1.42
+     "away": 5.95,
+     "draw": 5.3,
+     "home": 1.432
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-31T08:05:07+00:00",
-    "betway": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00"
+    "1xbet": "2027-01-01T08:05:06+00:00",
+    "betway": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00",
+    "betwinner": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "home",
-    "prob": 0.6614,
-    "base_prob": 0.6614,
+    "prob": 0.6484,
+    "base_prob": 0.6484,
     "confidence": "high",
     "reasons": [
-     "Prediction: AS Roma to win, 66% chance.",
+     "Prediction: AS Roma to win, 65% chance.",
      "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 66%; we broadly agree."
+     "Bookmakers' fair price says 65%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": [],
    "insights": [
@@ -1872,14 +1801,14 @@
      "home": 1.694
     },
     "betway": {
-     "away": 4.75,
-     "draw": 4.2,
-     "home": 1.615
+     "away": 5.0,
+     "draw": 4.333,
+     "home": 1.571
     },
     "pinnacle": {
-     "away": 5.05,
-     "draw": 4.35,
-     "home": 1.649
+     "away": 5.35,
+     "draw": 4.52,
+     "home": 1.598
     },
     "betwinner": {
      "away": 4.98,
@@ -1889,22 +1818,22 @@
    },
    "odds_at": {
     "1xbet": "2026-12-31T08:05:07+00:00",
-    "betway": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00"
+    "betway": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00",
+    "betwinner": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "home",
-    "prob": 0.5863,
-    "base_prob": 0.5863,
-    "confidence": "medium",
+    "prob": 0.6052,
+    "base_prob": 0.6052,
+    "confidence": "high",
     "reasons": [
-     "Prediction: Real Sociedad San Sebastian to win, 59% chance.",
+     "Prediction: Real Sociedad San Sebastian to win, 61% chance.",
      "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 59%; we broadly agree."
+     "Bookmakers' fair price says 61%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": [],
    "insights": [
@@ -1959,59 +1888,59 @@
    "kickoff": "2027-01-02T17:30:00+00:00",
    "odds": {
     "1xbet": {
-     "away": 3.02,
-     "draw": 3.78,
-     "home": 2.383
+     "away": 3.03,
+     "draw": 3.84,
+     "home": 2.353
     },
     "pinnacle": {
-     "away": 2.94,
-     "draw": 3.81,
-     "home": 2.34
+     "away": 2.99,
+     "draw": 3.79,
+     "home": 2.31
     },
     "betway": {
-     "away": 2.8,
+     "away": 2.9,
      "draw": 3.6,
      "home": 2.25
     },
     "betwinner": {
-     "away": 2.912,
-     "draw": 3.64,
-     "home": 2.3
+     "away": 2.925,
+     "draw": 3.7,
+     "home": 2.27
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00",
-    "betway": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00"
+    "1xbet": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00",
+    "betway": "2027-01-01T08:05:06+00:00",
+    "betwinner": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "home",
-    "prob": 0.419,
-    "base_prob": 0.4149,
+    "prob": 0.4238,
+    "base_prob": 0.4198,
     "confidence": "low",
     "reasons": [
      "Prediction: AFC Bournemouth to win, 42% chance.",
-     "News \u00b7 Aston Villa: Suspension: A sliding doors moment - so will the real Liverpool now stand up? (unconfirmed news) \u2192 Aston Villa -<1%",
+     "News \u00b7 Aston Villa: Suspension: A sliding-doors moment - so will the real Liverpool now stand up? (unconfirmed news) \u2192 Aston Villa -<1%",
      "News \u00b7 Aston Villa: Suspension: 'I don't agree' - VAR frustrates Emery after Mings red card (unconfirmed news) \u2192 Aston Villa -<1%",
-     "Bookmakers' fair price says 41%; we broadly agree."
+     "Bookmakers' fair price says 42%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": [],
    "insights": [
     [
      "Why the price",
-     "Aston Villa have a better league record, a strong away record, better recent form, which offsets AFC Bournemouth's home advantage."
+     "Mixed picture: AFC Bournemouth have better underlying numbers (xG); Aston Villa have a strong away record, better recent form. With home advantage counted, bookmakers make AFC Bournemouth slight favourites."
     ],
     [
      "Table",
-     "AFC Bournemouth 12th (23 pts from 17), Aston Villa 5th (28 pts from 17)."
+     "AFC Bournemouth 10th (26 pts from 18), Aston Villa 8th (28 pts from 18)."
     ],
     [
      "Recent form",
-     "last 5: AFC Bournemouth DLLDL (2 pts), Aston Villa WDWWW (13 pts)."
+     "last 5: AFC Bournemouth LLDLW (4 pts), Aston Villa DWWWL (10 pts)."
     ],
     [
      "Home / away",
@@ -2019,11 +1948,11 @@
     ],
     [
      "Goals per game",
-     "AFC Bournemouth 1.3 scored, 1.4 conceded; Aston Villa 1.8 scored, 1.4 conceded."
+     "AFC Bournemouth 1.3 scored, 1.3 conceded; Aston Villa 1.8 scored, 1.6 conceded."
     ],
     [
      "Chances (xG)",
-     "AFC Bournemouth create 1.8 and allow 1.4 a game; Aston Villa create 1.6 and allow 1.5."
+     "AFC Bournemouth create 1.8 and allow 1.3 a game; Aston Villa create 1.6 and allow 1.6."
     ],
     [
      "Head to head",
@@ -2032,10 +1961,10 @@
    ],
    "stats": {
     "code": "E0",
-    "home_pos": 12,
-    "away_pos": 5,
-    "home_form": "DLLDL",
-    "away_form": "WDWWW",
+    "home_pos": 10,
+    "away_pos": 8,
+    "home_form": "LLDLW",
+    "away_form": "DWWWL",
     "h2h": [
      0,
      1,
@@ -2052,44 +1981,44 @@
    "kickoff": "2027-01-02T19:45:00+00:00",
    "odds": {
     "1xbet": {
-     "away": 1.778,
-     "draw": 3.99,
-     "home": 4.94
+     "away": 1.831,
+     "draw": 3.95,
+     "home": 4.625
     },
     "pinnacle": {
-     "away": 1.793,
-     "draw": 3.82,
-     "home": 4.69
+     "away": 1.847,
+     "draw": 3.84,
+     "home": 4.35
     },
     "betway": {
-     "away": 1.75,
-     "draw": 3.75,
-     "home": 4.333
+     "away": 1.775,
+     "draw": 3.8,
+     "home": 4.2
     },
     "betwinner": {
-     "away": 1.715,
-     "draw": 3.84,
-     "home": 4.76
+     "away": 1.768,
+     "draw": 3.8,
+     "home": 4.46
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00",
-    "betway": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00"
+    "1xbet": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00",
+    "betway": "2027-01-01T08:05:06+00:00",
+    "betwinner": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "away",
-    "prob": 0.5401,
-    "base_prob": 0.5401,
+    "prob": 0.5248,
+    "base_prob": 0.5248,
     "confidence": "medium",
     "reasons": [
-     "Prediction: AC Milan to win, 54% chance.",
+     "Prediction: AC Milan to win, 52% chance.",
      "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 54%; we broadly agree."
+     "Bookmakers' fair price says 52%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": [],
    "insights": [
@@ -2145,7 +2074,7 @@
      "home": 15.0
     },
     "betway": {
-     "away": 1.154,
+     "away": 1.167,
      "draw": 8.0,
      "home": 13.0
     },
@@ -2155,73 +2084,31 @@
      "home": 14.0
     },
     "pinnacle": {
-     "away": 1.169,
-     "draw": 8.34,
-     "home": 15.84
+     "away": 1.171,
+     "draw": 8.26,
+     "home": 15.66
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-31T08:05:07+00:00",
-    "betway": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00"
+    "1xbet": "2027-01-01T08:05:06+00:00",
+    "betway": "2027-01-01T08:05:06+00:00",
+    "betwinner": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "away",
-    "prob": 0.8237,
-    "base_prob": 0.8237,
+    "prob": 0.822,
+    "base_prob": 0.822,
     "confidence": "high",
     "reasons": [
      "Prediction: FC Barcelona to win, 82% chance.",
      "Team news: nothing found that changes the picture.",
      "Bookmakers' fair price says 82%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
-   "value_bets": [],
-   "insights": [
-    [
-     "Why the price",
-     "FC Barcelona have a better league record, a strong away record, better recent form, better underlying numbers (xG), which offsets Espanyol Barcelona's home advantage."
-    ],
-    [
-     "Table",
-     "Espanyol Barcelona 10th (21 pts from 17), FC Barcelona 1st (51 pts from 18)."
-    ],
-    [
-     "Recent form",
-     "last 5: Espanyol Barcelona WDDDW (9 pts), FC Barcelona WWWWW (15 pts)."
-    ],
-    [
-     "Home / away",
-     "Espanyol Barcelona at home W1 D4 L3; FC Barcelona away W8 D0 L0."
-    ],
-    [
-     "Goals per game",
-     "Espanyol Barcelona 1.1 scored, 1.0 conceded; FC Barcelona 3.9 scored, 1.0 conceded."
-    ],
-    [
-     "Chances (xG)",
-     "Espanyol Barcelona create 1.1 and allow 1.3 a game; FC Barcelona create 3.2 and allow 1.0."
-    ],
-    [
-     "Head to head",
-     "last 2: Espanyol Barcelona 0 wins, 0 draws, FC Barcelona 2 wins (latest FC Barcelona 4-1 Espanyol Barcelona, Apr 2026)."
-    ]
-   ],
-   "stats": {
-    "code": "SP1",
-    "home_pos": 10,
-    "away_pos": 1,
-    "home_form": "WDDDW",
-    "away_form": "WWWWW",
-    "h2h": [
-     0,
-     0,
-     2
-    ]
-   }
+   "value_bets": []
   },
   {
    "id": "id1000003472036372",
@@ -2237,13 +2124,13 @@
      "home": 1.766
     },
     "betway": {
-     "away": 4.75,
+     "away": 5.0,
      "draw": 3.75,
-     "home": 1.7
+     "home": 1.667
     },
     "pinnacle": {
-     "away": 5.25,
-     "draw": 3.83,
+     "away": 5.33,
+     "draw": 3.79,
      "home": 1.719
     },
     "betwinner": {
@@ -2254,11 +2141,11 @@
    },
    "odds_at": {
     "1xbet": "2026-12-31T08:05:07+00:00",
-    "betway": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00"
+    "betway": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00",
+    "betwinner": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "home",
     "prob": 0.563,
@@ -2269,7 +2156,7 @@
      "Team news: nothing found that changes the picture.",
      "Bookmakers' fair price says 56%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": [],
    "insights": [
@@ -2329,9 +2216,9 @@
      "home": 2.015
     },
     "pinnacle": {
-     "away": 3.83,
-     "draw": 3.79,
-     "home": 1.97
+     "away": 3.86,
+     "draw": 3.82,
+     "home": 1.952
     },
     "betway": {
      "away": 3.6,
@@ -2346,22 +2233,22 @@
    },
    "odds_at": {
     "1xbet": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00",
     "betway": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00"
+    "betwinner": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "home",
-    "prob": 0.4916,
-    "base_prob": 0.4916,
+    "prob": 0.4959,
+    "base_prob": 0.4959,
     "confidence": "medium",
     "reasons": [
-     "Prediction: AS Monaco to win, 49% chance.",
+     "Prediction: AS Monaco to win, 50% chance.",
      "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 49%; we broadly agree."
+     "Bookmakers' fair price says 50%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": [],
    "insights": [
@@ -2421,9 +2308,9 @@
      "home": 1.552
     },
     "pinnacle": {
-     "away": 6.43,
-     "draw": 4.71,
-     "home": 1.5
+     "away": 6.46,
+     "draw": 4.7,
+     "home": 1.497
     },
     "betway": {
      "away": 5.75,
@@ -2438,22 +2325,22 @@
    },
    "odds_at": {
     "1xbet": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00",
     "betway": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00"
+    "betwinner": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "home",
-    "prob": 0.6444,
-    "base_prob": 0.6444,
+    "prob": 0.6451,
+    "base_prob": 0.6451,
     "confidence": "high",
     "reasons": [
-     "Prediction: Toulouse FC to win, 64% chance.",
+     "Prediction: Toulouse FC to win, 65% chance.",
      "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 64%; we broadly agree."
+     "Bookmakers' fair price says 65%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": [],
    "insights": [
@@ -2508,9 +2395,9 @@
    "kickoff": "2027-01-02T20:00:00+00:00",
    "odds": {
     "1xbet": {
-     "away": 2.061,
-     "draw": 3.77,
-     "home": 3.77
+     "away": 2.056,
+     "draw": 3.865,
+     "home": 3.7
     },
     "betway": {
      "away": 1.95,
@@ -2518,34 +2405,34 @@
      "home": 3.4
     },
     "pinnacle": {
-     "away": 2.01,
-     "draw": 3.92,
+     "away": 2.0,
+     "draw": 3.94,
      "home": 3.6
     },
     "betwinner": {
-     "away": 1.99,
-     "draw": 3.62,
-     "home": 3.62
+     "away": 1.984,
+     "draw": 3.72,
+     "home": 3.56
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-31T08:05:07+00:00",
-    "betway": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00"
+    "1xbet": "2027-01-01T08:05:06+00:00",
+    "betway": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00",
+    "betwinner": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "away",
-    "prob": 0.4828,
-    "base_prob": 0.4828,
+    "prob": 0.4847,
+    "base_prob": 0.4847,
     "confidence": "medium",
     "reasons": [
      "Prediction: Stade Rennais FC to win, 48% chance.",
      "Team news: nothing found that changes the picture.",
      "Bookmakers' fair price says 48%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": []
   },
@@ -2563,9 +2450,9 @@
      "home": 1.352
     },
     "betway": {
-     "away": 7.5,
-     "draw": 5.0,
-     "home": 1.333
+     "away": 8.5,
+     "draw": 5.25,
+     "home": 1.3
     },
     "betwinner": {
      "away": 9.3,
@@ -2573,29 +2460,29 @@
      "home": 1.325
     },
     "pinnacle": {
-     "away": 8.34,
-     "draw": 5.19,
-     "home": 1.348
+     "away": 8.7,
+     "draw": 5.28,
+     "home": 1.333
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-31T08:05:07+00:00",
-    "betway": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00"
+    "1xbet": "2027-01-01T08:05:06+00:00",
+    "betway": "2027-01-01T08:05:06+00:00",
+    "betwinner": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "home",
-    "prob": 0.7036,
-    "base_prob": 0.7036,
+    "prob": 0.7114,
+    "base_prob": 0.7114,
     "confidence": "high",
     "reasons": [
-     "Prediction: Sporting CP to win, 70% chance.",
+     "Prediction: Sporting CP to win, 71% chance.",
      "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 70%; we broadly agree."
+     "Bookmakers' fair price says 71%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": []
   },
@@ -2615,7 +2502,7 @@
     "betway": {
      "away": 9.0,
      "draw": 7.5,
-     "home": 1.222
+     "home": 1.2
     },
     "betwinner": {
      "away": 11.5,
@@ -2623,29 +2510,29 @@
      "home": 1.21
     },
     "pinnacle": {
-     "away": 10.58,
-     "draw": 7.6,
-     "home": 1.227
+     "away": 10.65,
+     "draw": 7.65,
+     "home": 1.225
     }
    },
    "odds_at": {
     "1xbet": "2026-12-31T08:05:07+00:00",
-    "betway": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00"
+    "betway": "2027-01-01T08:05:06+00:00",
+    "betwinner": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "home",
-    "prob": 0.7828,
-    "base_prob": 0.7828,
+    "prob": 0.7842,
+    "base_prob": 0.7842,
     "confidence": "high",
     "reasons": [
      "Prediction: Inter Milano to win, 78% chance.",
      "Team news: nothing found that changes the picture.",
      "Bookmakers' fair price says 78%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": [],
    "insights": [
@@ -2707,7 +2594,7 @@
     "betway": {
      "away": 3.6,
      "draw": 3.8,
-     "home": 1.875
+     "home": 1.85
     },
     "betwinner": {
      "away": 3.68,
@@ -2716,28 +2603,28 @@
     },
     "pinnacle": {
      "away": 3.89,
-     "draw": 3.98,
+     "draw": 3.99,
      "home": 1.909
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-31T08:05:07+00:00",
-    "betway": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00"
+    "1xbet": "2027-01-01T08:05:06+00:00",
+    "betway": "2027-01-01T08:05:06+00:00",
+    "betwinner": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "home",
-    "prob": 0.5075,
-    "base_prob": 0.5075,
+    "prob": 0.5078,
+    "base_prob": 0.5078,
     "confidence": "medium",
     "reasons": [
      "Prediction: Villarreal CF to win, 51% chance.",
      "Team news: nothing found that changes the picture.",
      "Bookmakers' fair price says 51%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": [],
    "insights": [
@@ -2797,7 +2684,7 @@
      "home": 1.85
     },
     "betway": {
-     "away": 3.8,
+     "away": 4.0,
      "draw": 4.0,
      "home": 1.75
     },
@@ -2807,29 +2694,29 @@
      "home": 1.784
     },
     "pinnacle": {
-     "away": 4.27,
-     "draw": 4.24,
-     "home": 1.775
+     "away": 4.31,
+     "draw": 4.06,
+     "home": 1.806
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-31T08:05:07+00:00",
-    "betway": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00"
+    "1xbet": "2027-01-01T08:05:06+00:00",
+    "betway": "2027-01-01T08:05:06+00:00",
+    "betwinner": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "home",
-    "prob": 0.5452,
-    "base_prob": 0.5452,
+    "prob": 0.5365,
+    "base_prob": 0.5365,
     "confidence": "medium",
     "reasons": [
-     "Prediction: Chelsea FC to win, 55% chance.",
+     "Prediction: Chelsea FC to win, 54% chance.",
      "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 55%; we broadly agree."
+     "Bookmakers' fair price says 54%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": [],
    "insights": [
@@ -2839,11 +2726,11 @@
     ],
     [
      "Table",
-     "Chelsea FC 8th (26 pts from 17), Newcastle United 10th (25 pts from 17)."
+     "Chelsea FC 7th (29 pts from 18), Newcastle United 9th (26 pts from 18)."
     ],
     [
      "Recent form",
-     "last 5: Chelsea FC WWDLW (10 pts), Newcastle United WLWWL (9 pts)."
+     "last 5: Chelsea FC WDLWW (10 pts), Newcastle United LWWLD (7 pts)."
     ],
     [
      "Home / away",
@@ -2851,11 +2738,11 @@
     ],
     [
      "Goals per game",
-     "Chelsea FC 1.9 scored, 1.8 conceded; Newcastle United 1.5 scored, 1.4 conceded."
+     "Chelsea FC 2.1 scored, 1.7 conceded; Newcastle United 1.6 scored, 1.4 conceded."
     ],
     [
      "Chances (xG)",
-     "Chelsea FC create 1.4 and allow 1.6 a game; Newcastle United create 1.3 and allow 1.6."
+     "Chelsea FC create 1.4 and allow 1.5 a game; Newcastle United create 1.3 and allow 1.6."
     ],
     [
      "Head to head",
@@ -2864,10 +2751,10 @@
    ],
    "stats": {
     "code": "E0",
-    "home_pos": 8,
-    "away_pos": 10,
-    "home_form": "WWDLW",
-    "away_form": "WLWWL",
+    "home_pos": 7,
+    "away_pos": 9,
+    "home_form": "WDLWW",
+    "away_form": "LWWLD",
     "h2h": [
      0,
      1,
@@ -2899,29 +2786,29 @@
      "home": 1.24
     },
     "pinnacle": {
-     "away": 10.24,
-     "draw": 6.5,
-     "home": 1.266
+     "away": 10.59,
+     "draw": 6.62,
+     "home": 1.257
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-31T08:05:07+00:00",
+    "1xbet": "2027-01-01T08:05:06+00:00",
     "betway": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00"
+    "betwinner": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "home",
-    "prob": 0.7585,
-    "base_prob": 0.7585,
+    "prob": 0.7642,
+    "base_prob": 0.7642,
     "confidence": "high",
     "reasons": [
      "Prediction: Como 1907 to win, 76% chance.",
      "Team news: nothing found that changes the picture.",
      "Bookmakers' fair price says 76%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": [],
    "insights": [
@@ -2992,17 +2879,17 @@
     },
     "pinnacle": {
      "away": 2.09,
-     "draw": 3.74,
-     "home": 3.51
+     "draw": 3.73,
+     "home": 3.52
     }
    },
    "odds_at": {
     "1xbet": "2026-12-31T08:05:07+00:00",
     "betway": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00"
+    "betwinner": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "away",
     "prob": 0.4642,
@@ -3013,7 +2900,7 @@
      "Team news: nothing found that changes the picture.",
      "Bookmakers' fair price says 46%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": [],
    "insights": [
@@ -3084,28 +2971,28 @@
     },
     "pinnacle": {
      "away": 2.02,
-     "draw": 3.64,
+     "draw": 3.65,
      "home": 3.82
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-31T08:05:07+00:00",
+    "1xbet": "2027-01-01T08:05:06+00:00",
     "betway": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00"
+    "betwinner": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "away",
-    "prob": 0.4799,
-    "base_prob": 0.4799,
+    "prob": 0.4803,
+    "base_prob": 0.4803,
     "confidence": "medium",
     "reasons": [
      "Prediction: Olympique Lyon to win, 48% chance.",
      "Team news: nothing found that changes the picture.",
      "Bookmakers' fair price says 48%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": [],
    "insights": [
@@ -3171,29 +3058,29 @@
      "home": 1.07
     },
     "pinnacle": {
-     "away": 26.39,
+     "away": 26.31,
      "draw": 13.49,
      "home": 1.086
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-31T08:05:07+00:00",
+    "1xbet": "2027-01-01T08:05:06+00:00",
     "betway": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00"
+    "betwinner": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "home",
-    "prob": 0.8915,
-    "base_prob": 0.8915,
+    "prob": 0.8914,
+    "base_prob": 0.8914,
     "confidence": "high",
     "reasons": [
      "Prediction: Real Madrid to win, 89% chance.",
      "Team news: nothing found that changes the picture.",
      "Bookmakers' fair price says 89%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": [],
    "insights": [
@@ -3271,10 +3158,10 @@
    "odds_at": {
     "1xbet": "2026-12-31T08:05:07+00:00",
     "betway": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00"
+    "betwinner": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "home",
     "prob": 0.3651,
@@ -3285,7 +3172,7 @@
      "Team news: nothing found that changes the picture.",
      "Bookmakers' fair price says 37%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": [],
    "insights": [
@@ -3357,12 +3244,12 @@
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-31T08:05:07+00:00",
-    "betway": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00"
+    "1xbet": "2027-01-01T08:05:06+00:00",
+    "betway": "2027-01-01T08:05:06+00:00",
+    "betwinner": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "home",
     "prob": 0.4982,
@@ -3373,7 +3260,7 @@
      "Team news: nothing found that changes the picture.",
      "Bookmakers' fair price says 50%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": [],
    "insights": [
@@ -3451,10 +3338,10 @@
    "odds_at": {
     "1xbet": "2026-12-31T08:05:07+00:00",
     "betway": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00"
+    "betwinner": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "home",
     "prob": 0.7189,
@@ -3465,7 +3352,7 @@
      "Team news: nothing found that changes the picture.",
      "Bookmakers' fair price says 72%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": [],
    "insights": [
@@ -3526,8 +3413,8 @@
     },
     "betway": {
      "away": 4.333,
-     "draw": 4.2,
-     "home": 1.65
+     "draw": 4.0,
+     "home": 1.667
     },
     "betwinner": {
      "away": 4.66,
@@ -3535,29 +3422,29 @@
      "home": 1.664
     },
     "pinnacle": {
-     "away": 4.65,
-     "draw": 4.38,
-     "home": 1.694
+     "away": 4.68,
+     "draw": 4.2,
+     "home": 1.719
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-31T08:05:07+00:00",
-    "betway": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00"
+    "1xbet": "2027-01-01T08:05:06+00:00",
+    "betway": "2027-01-01T08:05:06+00:00",
+    "betwinner": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "home",
-    "prob": 0.5711,
-    "base_prob": 0.5711,
+    "prob": 0.5629,
+    "base_prob": 0.5629,
     "confidence": "medium",
     "reasons": [
-     "Prediction: Manchester City to win, 57% chance.",
+     "Prediction: Manchester City to win, 56% chance.",
      "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 57%; we broadly agree."
+     "Bookmakers' fair price says 56%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": [],
    "insights": [
@@ -3567,11 +3454,11 @@
     ],
     [
      "Table",
-     "Manchester City 2nd (34 pts from 17), Tottenham Hotspur 11th (23 pts from 17)."
+     "Manchester City 2nd (35 pts from 18), Tottenham Hotspur 12th (24 pts from 18)."
     ],
     [
      "Recent form",
-     "last 5: Manchester City WDDWW (11 pts), Tottenham Hotspur DDLLW (5 pts)."
+     "last 5: Manchester City DDWWD (9 pts), Tottenham Hotspur DLLWD (5 pts)."
     ],
     [
      "Home / away",
@@ -3579,11 +3466,11 @@
     ],
     [
      "Goals per game",
-     "Manchester City 2.0 scored, 1.3 conceded; Tottenham Hotspur 1.1 scored, 1.0 conceded."
+     "Manchester City 1.9 scored, 1.2 conceded; Tottenham Hotspur 1.1 scored, 1.0 conceded."
     ],
     [
      "Chances (xG)",
-     "Manchester City create 2.0 and allow 1.2 a game; Tottenham Hotspur create 1.3 and allow 1.1."
+     "Manchester City create 1.9 and allow 1.2 a game; Tottenham Hotspur create 1.4 and allow 1.1."
     ],
     [
      "Head to head",
@@ -3593,9 +3480,9 @@
    "stats": {
     "code": "E0",
     "home_pos": 2,
-    "away_pos": 11,
-    "home_form": "WDDWW",
-    "away_form": "DDLLW",
+    "away_pos": 12,
+    "home_form": "DDWWD",
+    "away_form": "DLLWD",
     "h2h": [
      0,
      1,
@@ -3627,29 +3514,29 @@
      "home": 7.8
     },
     "pinnacle": {
-     "away": 1.432,
-     "draw": 4.93,
-     "home": 7.45
+     "away": 1.431,
+     "draw": 4.95,
+     "home": 7.47
     }
    },
    "odds_at": {
     "1xbet": "2026-12-31T08:05:07+00:00",
-    "betway": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00"
+    "betway": "2027-01-01T08:05:06+00:00",
+    "betwinner": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "away",
-    "prob": 0.6745,
-    "base_prob": 0.6745,
+    "prob": 0.6754,
+    "base_prob": 0.6754,
     "confidence": "high",
     "reasons": [
-     "Prediction: SSC Napoli to win, 67% chance.",
+     "Prediction: SSC Napoli to win, 68% chance.",
      "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 67%; we broadly agree."
+     "Bookmakers' fair price says 68%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": [],
    "insights": [
@@ -3709,9 +3596,9 @@
      "home": 2.61
     },
     "betway": {
-     "away": 2.6,
+     "away": 2.625,
      "draw": 3.5,
-     "home": 2.5
+     "home": 2.4
     },
     "betwinner": {
      "away": 2.675,
@@ -3719,29 +3606,29 @@
      "home": 2.515
     },
     "pinnacle": {
-     "away": 2.68,
+     "away": 2.77,
      "draw": 3.65,
-     "home": 2.61
+     "home": 2.53
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-31T08:05:07+00:00",
-    "betway": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00"
+    "1xbet": "2027-01-01T08:05:06+00:00",
+    "betway": "2027-01-01T08:05:06+00:00",
+    "betwinner": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "home",
-    "prob": 0.3719,
-    "base_prob": 0.3719,
+    "prob": 0.3837,
+    "base_prob": 0.3837,
     "confidence": "low",
     "reasons": [
-     "Prediction: Malaga CF to win, 37% chance.",
+     "Prediction: Malaga CF to win, 38% chance.",
      "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 37%; we broadly agree."
+     "Bookmakers' fair price says 38%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": [],
    "insights": [
@@ -3808,28 +3695,28 @@
     },
     "pinnacle": {
      "away": 1.729,
-     "draw": 4.54,
-     "home": 4.24
+     "draw": 4.57,
+     "home": 4.23
     }
    },
    "odds_at": {
     "1xbet": "2026-12-31T08:05:07+00:00",
-    "betway": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00"
+    "betway": "2027-01-01T08:05:06+00:00",
+    "betwinner": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "away",
-    "prob": 0.5591,
-    "base_prob": 0.5591,
+    "prob": 0.5596,
+    "base_prob": 0.5596,
     "confidence": "medium",
     "reasons": [
      "Prediction: Athletic Bilbao to win, 56% chance.",
      "Team news: nothing found that changes the picture.",
      "Bookmakers' fair price says 56%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": [],
    "insights": [
@@ -3885,8 +3772,8 @@
      "home": 3.995
     },
     "betway": {
-     "away": 1.909,
-     "draw": 3.4,
+     "away": 1.95,
+     "draw": 3.3,
      "home": 3.8
     },
     "betwinner": {
@@ -3895,29 +3782,29 @@
      "home": 3.84
     },
     "pinnacle": {
-     "away": 1.98,
+     "away": 2.01,
      "draw": 3.45,
-     "home": 4.23
+     "home": 4.08
     }
    },
    "odds_at": {
     "1xbet": "2026-12-31T08:05:07+00:00",
-    "betway": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00"
+    "betway": "2027-01-01T08:05:06+00:00",
+    "betwinner": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "away",
-    "prob": 0.4897,
-    "base_prob": 0.4897,
+    "prob": 0.4819,
+    "base_prob": 0.4819,
     "confidence": "medium",
     "reasons": [
-     "Prediction: Juventus Turin to win, 49% chance.",
+     "Prediction: Juventus Turin to win, 48% chance.",
      "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 49%; we broadly agree."
+     "Bookmakers' fair price says 48%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": [
     {
@@ -3986,7 +3873,7 @@
      "home": 4.975
     },
     "betway": {
-     "away": 1.6,
+     "away": 1.571,
      "draw": 4.5,
      "home": 4.5
     },
@@ -3996,29 +3883,29 @@
      "home": 4.78
     },
     "pinnacle": {
-     "away": 1.621,
-     "draw": 4.65,
-     "home": 4.95
+     "away": 1.609,
+     "draw": 4.69,
+     "home": 5.02
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-31T08:05:07+00:00",
-    "betway": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00"
+    "1xbet": "2027-01-01T08:05:06+00:00",
+    "betway": "2027-01-01T08:05:06+00:00",
+    "betwinner": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "away",
-    "prob": 0.5966,
-    "base_prob": 0.5966,
-    "confidence": "medium",
+    "prob": 0.6011,
+    "base_prob": 0.6011,
+    "confidence": "high",
     "reasons": [
      "Prediction: Paris Saint-Germain to win, 60% chance.",
      "Team news: nothing found that changes the picture.",
      "Bookmakers' fair price says 60%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": [],
    "insights": [
@@ -4088,29 +3975,29 @@
      "home": 1.875
     },
     "pinnacle": {
-     "away": 4.12,
-     "draw": 3.6,
-     "home": 1.952
+     "away": 4.13,
+     "draw": 3.57,
+     "home": 1.961
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-31T08:05:07+00:00",
-    "betway": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00"
+    "1xbet": "2027-01-01T08:05:06+00:00",
+    "betway": "2027-01-01T08:05:06+00:00",
+    "betwinner": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "home",
-    "prob": 0.496,
-    "base_prob": 0.496,
+    "prob": 0.494,
+    "base_prob": 0.494,
     "confidence": "medium",
     "reasons": [
-     "Prediction: RC Celta de Vigo to win, 50% chance.",
+     "Prediction: RC Celta de Vigo to win, 49% chance.",
      "Team news: nothing found that changes the picture.",
-     "Bookmakers' fair price says 50%; we broadly agree."
+     "Bookmakers' fair price says 49%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": []
   },
@@ -4130,7 +4017,7 @@
     "betway": {
      "away": 5.25,
      "draw": 4.2,
-     "home": 1.533
+     "home": 1.55
     },
     "betwinner": {
      "away": 5.75,
@@ -4138,29 +4025,29 @@
      "home": 1.56
     },
     "pinnacle": {
-     "away": 5.68,
-     "draw": 4.3,
-     "home": 1.552
+     "away": 5.61,
+     "draw": 4.24,
+     "home": 1.564
     }
    },
    "odds_at": {
-    "1xbet": "2026-12-31T08:05:07+00:00",
-    "betway": "2026-12-31T08:05:07+00:00",
-    "betwinner": "2026-12-31T08:05:07+00:00",
-    "pinnacle": "2026-12-31T08:05:07+00:00"
+    "1xbet": "2027-01-01T08:05:06+00:00",
+    "betway": "2027-01-01T08:05:06+00:00",
+    "betwinner": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00"
    },
-   "last_snapshot": "2026-12-31T08:05:07+00:00",
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
    "prediction": {
     "outcome": "home",
-    "prob": 0.6119,
-    "base_prob": 0.6119,
+    "prob": 0.6069,
+    "base_prob": 0.6069,
     "confidence": "high",
     "reasons": [
      "Prediction: Vitoria SC Guimaraes to win, 61% chance.",
      "Team news: nothing found that changes the picture.",
      "Bookmakers' fair price says 61%; we broadly agree."
     ],
-    "made_at": "2026-12-31T08:05:07+00:00"
+    "made_at": "2027-01-01T08:05:06+00:00"
    },
    "value_bets": [],
    "insights": [
@@ -4170,7 +4057,7 @@
     ],
     [
      "Table",
-     "Vitoria SC Guimaraes 13th (15 pts from 15), Rio Ave FC 15th (12 pts from 15)."
+     "Vitoria SC Guimaraes 13th (15 pts from 15), Rio Ave FC 16th (12 pts from 15)."
     ],
     [
      "Recent form",
@@ -4196,11 +4083,179 @@
    "stats": {
     "code": "P1",
     "home_pos": 13,
-    "away_pos": 15,
+    "away_pos": 16,
     "home_form": "LDDWD",
     "away_form": "LDDWL",
     "h2h": [
      2,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "id1000000872478806",
+   "sport": "football",
+   "league": "Spain LaLiga",
+   "home": "Real Betis Seville",
+   "away": "Deportivo Alaves",
+   "kickoff": "2027-01-04T20:00:00+00:00",
+   "odds": {
+    "betwinner": {
+     "away": 4.8,
+     "draw": 4.2,
+     "home": 1.65
+    },
+    "pinnacle": {
+     "away": 4.68,
+     "draw": 4.24,
+     "home": 1.714
+    }
+   },
+   "odds_at": {
+    "betwinner": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00"
+   },
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
+   "prediction": {
+    "outcome": "home",
+    "prob": 0.5648,
+    "base_prob": 0.5648,
+    "confidence": "medium",
+    "reasons": [
+     "Prediction: Real Betis Seville to win, 56% chance.",
+     "Team news: nothing found that changes the picture.",
+     "Bookmakers' fair price says 56%; we broadly agree."
+    ],
+    "made_at": "2027-01-01T08:05:06+00:00"
+   },
+   "value_bets": [],
+   "insights": [
+    [
+     "Why the price",
+     "Mixed picture: Real Betis Seville have a better league record, a stronger home record; Deportivo Alaves have better recent form, better underlying numbers (xG). With home advantage counted, bookmakers make Real Betis Seville slight favourites."
+    ],
+    [
+     "Table",
+     "Real Betis Seville 4th (31 pts from 17), Deportivo Alaves 9th (24 pts from 17)."
+    ],
+    [
+     "Recent form",
+     "last 5: Real Betis Seville DLWDL (5 pts), Deportivo Alaves WWDDW (11 pts)."
+    ],
+    [
+     "Home / away",
+     "Real Betis Seville at home W5 D1 L2; Deportivo Alaves away W1 D4 L3."
+    ],
+    [
+     "Goals per game",
+     "Real Betis Seville 1.7 scored, 1.5 conceded; Deportivo Alaves 1.6 scored, 1.4 conceded."
+    ],
+    [
+     "Chances (xG)",
+     "Real Betis Seville create 1.6 and allow 1.8 a game; Deportivo Alaves create 1.6 and allow 1.3."
+    ],
+    [
+     "Head to head",
+     "last 2: Real Betis Seville 1 win, 0 draws, Deportivo Alaves 1 win (latest Deportivo Alaves 2-1 Real Betis Seville, Jan 2026)."
+    ]
+   ],
+   "stats": {
+    "code": "SP1",
+    "home_pos": 4,
+    "away_pos": 9,
+    "home_form": "DLWDL",
+    "away_form": "WWDDW",
+    "h2h": [
+     1,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "id1000023877245936",
+   "sport": "football",
+   "league": "Portugal Liga Portugal",
+   "home": "Estoril Praia",
+   "away": "Maritimo Madeira",
+   "kickoff": "2027-01-04T20:15:00+00:00",
+   "odds": {
+    "1xbet": {
+     "away": 3.295,
+     "draw": 3.545,
+     "home": 2.243
+    },
+    "betway": {
+     "away": 3.1,
+     "draw": 3.6,
+     "home": 2.1
+    },
+    "betwinner": {
+     "away": 3.22,
+     "draw": 3.46,
+     "home": 2.195
+    },
+    "pinnacle": {
+     "away": 3.26,
+     "draw": 3.62,
+     "home": 2.15
+    }
+   },
+   "odds_at": {
+    "1xbet": "2027-01-01T08:05:06+00:00",
+    "betway": "2027-01-01T08:05:06+00:00",
+    "betwinner": "2027-01-01T08:05:06+00:00",
+    "pinnacle": "2027-01-01T08:05:06+00:00"
+   },
+   "last_snapshot": "2027-01-01T08:05:06+00:00",
+   "prediction": {
+    "outcome": "home",
+    "prob": 0.4438,
+    "base_prob": 0.4438,
+    "confidence": "low",
+    "reasons": [
+     "Prediction: Estoril Praia to win, 44% chance.",
+     "Team news: nothing found that changes the picture.",
+     "Bookmakers' fair price says 44%; we broadly agree."
+    ],
+    "made_at": "2027-01-01T08:05:06+00:00"
+   },
+   "value_bets": [],
+   "insights": [
+    [
+     "Why the price",
+     "Estoril Praia have better recent form, plus home advantage \u2014 that is why they are favourites."
+    ],
+    [
+     "Table",
+     "Estoril Praia 18th (7 pts from 15), Maritimo Madeira 17th (9 pts from 15)."
+    ],
+    [
+     "Recent form",
+     "last 5: Estoril Praia LDWLD (5 pts), Maritimo Madeira LLLDL (1 pts)."
+    ],
+    [
+     "Home / away",
+     "Estoril Praia at home W1 D4 L3; Maritimo Madeira away W1 D2 L4."
+    ],
+    [
+     "Goals per game",
+     "Estoril Praia 0.7 scored, 1.8 conceded; Maritimo Madeira 0.9 scored, 2.1 conceded."
+    ],
+    [
+     "Chances (xG)",
+     "Estoril Praia create 1.1 and allow 1.6 a game; Maritimo Madeira create 1.1 and allow 1.4."
+    ]
+   ],
+   "stats": {
+    "code": "P1",
+    "home_pos": 18,
+    "away_pos": 17,
+    "home_form": "LDWLD",
+    "away_form": "LLLDL",
+    "h2h": [
+     0,
      0,
      0
     ]
